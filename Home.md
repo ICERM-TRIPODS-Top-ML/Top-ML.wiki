@@ -24,9 +24,11 @@ In the terminal, try typing the following command.
 python classifier_compare.py
 ```
 
-You should get the following image as output!
+You should get something like the following image as output!
+
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/classifier_compare.png)
 
+The first column is the input data, the next three columns show a K nearest neighbors classification for different values of K, and the final three columns show Support Vector Machine (SVM) classifiers, with linear, radial, and polynomial kernels.
 
 
 ## Topological feature vectors
