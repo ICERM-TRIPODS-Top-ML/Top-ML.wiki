@@ -16,6 +16,8 @@ We will be using Ripser in this tutorial. The code for Ripser is available at ht
 
 ## Machine learning
 
+The code in this section is taken and modified from http://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html. For further examples of machine learning with scikit-learn, see http://scikit-learn.org/stable/tutorial/basic/tutorial.html and http://scikit-learn.org/stable/user_guide.html.
+
 Open a terminal on your machine, and change directories to the `machine-learning' folder.
 
 In the terminal, try typing the following command.
