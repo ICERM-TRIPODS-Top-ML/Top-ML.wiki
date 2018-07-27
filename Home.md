@@ -77,7 +77,7 @@ We have trained a model on the training set, and this model identifies the corre
 
 ## Devanagari Example
 
-![](https://en.wikipedia.org/wiki/Devanagari#/media/File:Chandas_typeface_specimen.svg)
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/Chandas_typeface_specimen.png)
 
 # Bibliography
 
