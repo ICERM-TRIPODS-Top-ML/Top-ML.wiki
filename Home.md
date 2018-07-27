@@ -10,10 +10,6 @@ The code in this repository is written in python.
 
 Installing and running new code is annoying, especially if it is in a language (perhaps python) that is unfamiliar to you. Nevertheless, we believe that it is extremely important for all practitioners of machine learning to have some exposure to python. For this reason, the time you spend getting python running on your machine is time well spent, even though this can feel like a frustrating investment of time.
 
-## Persistent homology
-
-We will be using Ripser in this tutorial. The code for Ripser is available at https://github.com/Ripser/ripser, and you can also run a live demo in a browser at http://live.ripser.org/.
-
 ## Machine learning
 
 The code in this section is taken and modified from http://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html. For further examples of machine learning with scikit-learn, see http://scikit-learn.org/stable/tutorial/basic/tutorial.html and http://scikit-learn.org/stable/user_guide.html.
@@ -31,6 +27,11 @@ You should get something like the following image as output!
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/classifier_compare.png)
 
 The first column is the input data, the next three columns show a K nearest neighbors classification for different values of K, and the final three columns show Support Vector Machine (SVM) classifiers, with linear, radial, and polynomial kernels.
+
+
+## Persistent homology
+
+We will be using Ripser in this tutorial. The code for Ripser is available at https://github.com/Ripser/ripser, and you can also run a live demo in a browser at http://live.ripser.org/.
 
 
 ## Topological feature vectors
