@@ -31,8 +31,11 @@ The first column is the input data, the next three columns show a K nearest neig
 
 ## Persistent homology
 
-We will be using Ripser in this tutorial. The code for Ripser is available at https://github.com/Ripser/ripser, and you can also run a live demo in a browser at http://live.ripser.org/.
+We will be using Ripser in this tutorial.
 
+# The easiest way to run Ripser is in a live demo in your browser. Try it out! The webpage is http://live.ripser.org/.
+
+# A more advanced (but very useful) step is to now download Ripser to your machine and to run it locally. This allows you to perform larger computations. You may download the code for Ripser at https://github.com/Ripser/ripser.
 
 ## Topological feature vectors
 
