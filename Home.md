@@ -77,6 +77,8 @@ We have trained a model on the training set, and this model identifies the corre
 
 ## Devanagari Example
 
+![](https://en.wikipedia.org/wiki/Devanagari#/media/File:Chandas_typeface_specimen.svg)
+
 # Bibliography
 
 M. A. Armstrong. _Basic Topology_. Springer, New York, Berlin, 1983.
