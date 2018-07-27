@@ -1,24 +1,20 @@
-## Introduction
+# Introduction
 
 This tutorial accompanies the TRIPODS Summer Bootcamp: Topology and Machine Learning, https://icerm.brown.edu/tripods/tri18-2-tml/
 
 If you code up a cool related example, please let us know and we may add it to this repository!
 
-## Python
+# Python
 
-The code in this repository is written in python. 
+The code in this repository is written in Python. 
 
-Installing and running new code is annoying, especially if it is in a language (perhaps python) that is unfamiliar to you. Nevertheless, we believe that it is extremely important for all practitioners of machine learning to have some exposure to python. For this reason, the time you spend getting python running on your machine is time well spent, even though this can feel like a frustrating investment of time.
+Installing and running new code is annoying, especially if it is in a language (perhaps Python) that is unfamiliar to you. Nevertheless, we believe that it is extremely important for all practitioners of machine learning to have some exposure to Python. For this reason, the time you spend getting python running on your machine is time well spent, even though this can feel like a frustrating investment of time.
 
-## Persistent homology
-
-We will be using Ripser in this tutorial. The code for Ripser is available at https://github.com/Ripser/ripser, and you can also run a live demo in a browser at http://live.ripser.org/.
-
-## Machine learning
+# Machine learning
 
 The code in this section is taken and modified from http://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html. For further examples of machine learning with scikit-learn, see http://scikit-learn.org/stable/tutorial/basic/tutorial.html and http://scikit-learn.org/stable/user_guide.html.
 
-Open a terminal on your machine, and change directories to the `machine-learning' folder.
+Open a terminal on your machine, and change directories to the `Top-ML/machine-learning' folder.
 
 In the terminal, try typing the following command.
 
@@ -33,9 +29,57 @@ You should get something like the following image as output!
 The first column is the input data, the next three columns show a K nearest neighbors classification for different values of K, and the final three columns show Support Vector Machine (SVM) classifiers, with linear, radial, and polynomial kernels.
 
 
-## Topological feature vectors
+# Persistent homology
 
-## Bibliography
+We will be using Ripser in this tutorial.
+
+## Ripser in your browser
+
+The easiest way to run Ripser is in a live demo in your browser. Try it out! The webpage is http://live.ripser.org/.
+
+## Ripser on your machine
+
+A more advanced (but very useful) step is to now download Ripser to your machine and to run it locally. This allows you to perform larger computations. You may download the code for Ripser at https://github.com/Ripser/ripser. Ripser is written in C++.
+
+## Ripser with Python
+
+Melissa Mcguirl has written very nice code for using Ripser with Python, which is what we will use in this section. Make sure that ripser is in your Python path.
+
+Change directories to the `Top-ML/persistent-homology` folder. In your terminal, try running the command
+```
+python getBarCodes.py -i examples/ -o ripser_outputs/
+```
+This will take every distance matrix in the folder `examples`, compute the persistent homology barcodes for the Vietoris-Rips complex built on top of this metric space, and print the output barcodes to the folder `ripser_ouptuts`.
+
+# Topological feature vectors
+
+We now give some examples of using topology in order to produce feature vectors for a machine learning task.
+
+# Topological feature vectors - Euler curves
+
+This section contains python code to use the SECT (Smooth Euler Characteristic Transform) to compare images. For some theoretical results on the SECT, see: https://arxiv.org/pdf/1611.06818.pdf.
+
+## MNIST Example
+
+At the webpage https://pjreddie.com/projects/mnist-in-csv/, download the MNIST training and testing csv files, which will be titled `mnist_test.csv` and `mnist_train.csv`. Copy these files into the `Top-ML/topological-feature-vectors/euler-curves` folder.
+
+Change directories to this same `euler-curves` folder. In your terminal, try running the command
+```
+python mnist.py
+```
+This command takes around two minutes to run. You should git output like the following.
+```
+Loading the MNIST data ...
+Analyzing the MNIST data ...
+Accuracy on the test set: 81%
+```
+We have trained a model on the training set, and this model identifies the correct digit in the test set with (around) 81% accuracy. It is important to note that this is nowhere near the state-of-the-art; it is not difficult to find classifiers on the MNIST data set that achieve an accuracy within a few percentage points of 100%!
+
+## Devanagari Example
+
+![](https://en.wikipedia.org/wiki/Devanagari#/media/File:Chandas_typeface_specimen.svg)
+
+# Bibliography
 
 M. A. Armstrong. _Basic Topology_. Springer, New York, Berlin, 1983.
 
