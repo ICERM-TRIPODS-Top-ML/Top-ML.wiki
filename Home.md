@@ -6,15 +6,15 @@ If you code up a cool related example, please let us know and we may add it to t
 
 # Python
 
-The code in this repository is written in python. 
+The code in this repository is written in Python. 
 
-Installing and running new code is annoying, especially if it is in a language (perhaps python) that is unfamiliar to you. Nevertheless, we believe that it is extremely important for all practitioners of machine learning to have some exposure to python. For this reason, the time you spend getting python running on your machine is time well spent, even though this can feel like a frustrating investment of time.
+Installing and running new code is annoying, especially if it is in a language (perhaps Python) that is unfamiliar to you. Nevertheless, we believe that it is extremely important for all practitioners of machine learning to have some exposure to Python. For this reason, the time you spend getting python running on your machine is time well spent, even though this can feel like a frustrating investment of time.
 
 # Machine learning
 
 The code in this section is taken and modified from http://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html. For further examples of machine learning with scikit-learn, see http://scikit-learn.org/stable/tutorial/basic/tutorial.html and http://scikit-learn.org/stable/user_guide.html.
 
-Open a terminal on your machine, and change directories to the `machine-learning' folder.
+Open a terminal on your machine, and change directories to the `Top-ML/machine-learning' folder.
 
 In the terminal, try typing the following command.
 
@@ -41,7 +41,15 @@ The easiest way to run Ripser is in a live demo in your browser. Try it out! The
 
 A more advanced (but very useful) step is to now download Ripser to your machine and to run it locally. This allows you to perform larger computations. You may download the code for Ripser at https://github.com/Ripser/ripser. Ripser is written in C++.
 
-### Ripser with python
+### Ripser with Python
+
+Melissa Mcguirl has written very nice code for using Ripser with Python, which is what we will use in this section. Make sure that ripser is in your Python path.
+
+Change directories to the `Top-ML/persistent-homology` folder. In your terminal, try running the command
+```
+python getBarCodes.py -i distance_matrices/ -o ripser_outputs/
+```
+This will take every distance matrix in the folder `examples`, compute the persistent homology barcodes for the Vietoris-Rips complex built on top of this metric space, and print the output barcodes to the folder `ripser_ouptuts`.
 
 # Topological feature vectors
 
