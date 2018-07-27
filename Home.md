@@ -91,6 +91,7 @@ In your terminal, try running the command
 ```
 python devanagari.py
 ```
+To get this command to work, you first may need to install the imageo package, perhaps via the command `pip install imageo` (potentially with a sudo out front, if you are daring, depending on your permissions).
 This command takes around five minutes to run. You should git output like the following.
 ```
 Loading the Devanagari data ...
