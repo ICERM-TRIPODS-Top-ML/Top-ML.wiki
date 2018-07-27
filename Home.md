@@ -77,7 +77,23 @@ We have trained a model on the training set, and this model identifies the corre
 
 ## Devanagari Example
 
+The following image of Devanagari script is from wikipedia (https://en.wikipedia.org/wiki/Devanagari). This script is used in India and Nepal.
+
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/Chandas_typeface_specimen.png)
+
+We perform a similar classification task on the Devanagari script. At the webpage https://archive.ics.uci.edu/ml/datasets/Devanagari+Handwritten+Character+Dataset, download the folder at the link "Data Folder". The result should be called `DevanagariHandwritenCharacterDataset.zip"; unzip this folder and place it in the `Top-ML/topological-feature-vectors/euler-curves` folder.
+
+In your terminal, try running the command
+```
+python devanagari.py
+```
+This command takes around two minutes to run. You should git output like the following.
+```
+Loading the Devanagari data ...
+Analyzing the Devanagari data ...
+Accuracy on the test set: 81%
+```
+We have trained a model on the training set, and this model identifies the correct character in the test set with (around) 81% accuracy.
 
 # Bibliography
 
