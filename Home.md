@@ -73,7 +73,7 @@ Loading the MNIST data ...
 Analyzing the MNIST data ...
 Accuracy on the test set: 81%
 ```
-We have trained a model on the training set, and this model identifies the correct digit in the test set with (around) 81% accuracy.
+We have trained a model on the training set, and this model identifies the correct digit in the test set with (around) 81% accuracy. It is important to note that this is nowhere near the state-of-the-art; it is not difficult to find classifiers on the MNIST data set that achieve an accuracy within a few percentage points of 100%!
 
 ## Devanagari Example
 
