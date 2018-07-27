@@ -85,7 +85,7 @@ The following image of Devanagari script, which is used in India and Nepal, is f
 
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/Chandas_typeface_specimen.png)
 
-We perform a similar classification task on the Devanagari script. At the webpage https://archive.ics.uci.edu/ml/datasets/Devanagari+Handwritten+Character+Dataset, download the folder at the link "Data Folder". The result should be called `DevanagariHandwritenCharacterDataset.zip"; unzip this folder and place it in the `Top-ML/topological-feature-vectors/euler-curves` folder.
+We perform a similar classification task on the Devanagari script. At the webpage https://archive.ics.uci.edu/ml/datasets/Devanagari+Handwritten+Character+Dataset, download the folder at the link "Data Folder". The result should be called `DevanagariHandwritenCharacterDataset.zip`; unzip this folder and place it in the `Top-ML/topological-feature-vectors/euler-curves` folder.
 
 In your terminal, try running the command
 ```
