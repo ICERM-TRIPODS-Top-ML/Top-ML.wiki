@@ -47,7 +47,7 @@ Melissa Mcguirl has written very nice code for using Ripser with Python, which i
 
 Change directories to the `Top-ML/persistent-homology` folder. In your terminal, try running the command
 ```
-python getBarCodes.py -i distance_matrices/ -o ripser_outputs/
+python getBarCodes.py -i examples/ -o ripser_outputs/
 ```
 This will take every distance matrix in the folder `examples`, compute the persistent homology barcodes for the Vietoris-Rips complex built on top of this metric space, and print the output barcodes to the folder `ripser_ouptuts`.
 
