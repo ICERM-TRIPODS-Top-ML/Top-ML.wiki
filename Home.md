@@ -1,16 +1,16 @@
-## Introduction
+# Introduction
 
 This tutorial accompanies the TRIPODS Summer Bootcamp: Topology and Machine Learning, https://icerm.brown.edu/tripods/tri18-2-tml/
 
 If you code up a cool related example, please let us know and we may add it to this repository!
 
-## Python
+# Python
 
 The code in this repository is written in python. 
 
 Installing and running new code is annoying, especially if it is in a language (perhaps python) that is unfamiliar to you. Nevertheless, we believe that it is extremely important for all practitioners of machine learning to have some exposure to python. For this reason, the time you spend getting python running on your machine is time well spent, even though this can feel like a frustrating investment of time.
 
-## Machine learning
+# Machine learning
 
 The code in this section is taken and modified from http://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html. For further examples of machine learning with scikit-learn, see http://scikit-learn.org/stable/tutorial/basic/tutorial.html and http://scikit-learn.org/stable/user_guide.html.
 
@@ -29,7 +29,7 @@ You should get something like the following image as output!
 The first column is the input data, the next three columns show a K nearest neighbors classification for different values of K, and the final three columns show Support Vector Machine (SVM) classifiers, with linear, radial, and polynomial kernels.
 
 
-## Persistent homology
+# Persistent homology
 
 We will be using Ripser in this tutorial.
 
@@ -43,9 +43,9 @@ A more advanced (but very useful) step is to now download Ripser to your machine
 
 ### Ripser with python
 
-## Topological feature vectors
+# Topological feature vectors
 
-## Bibliography
+# Bibliography
 
 M. A. Armstrong. _Basic Topology_. Springer, New York, Berlin, 1983.
 
