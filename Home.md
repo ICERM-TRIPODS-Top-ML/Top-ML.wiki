@@ -77,7 +77,7 @@ Loading the MNIST data ...
 Analyzing the MNIST data ...
 Accuracy on the test set: 81%
 ```
-This code computes the Euler characteristic curves for a variety of directions on the MNIST training and testing data. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the digit in the test set with (around) 81% accuracy. It is important to note that this is nowhere near the state-of-the-art; it is not difficult to find classifiers on the MNIST data set that achieve an accuracy within a few percentage points of 100%!
+This code computes the Euler characteristic curves for a variety of directions on the MNIST training and testing data. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the digit in the test set with (around) 81% accuracy. It is possible to increase this to over 90% accuracy by increasing the training time. It is important to note that this is nowhere near the state-of-the-art; it is not difficult to find classifiers on the MNIST data set that achieve an accuracy within a few percentage points of 100%!
 
 ## Devanagari Example
 
@@ -98,7 +98,7 @@ Loading the Devanagari data ...
 Analyzing the Devanagari data ...
 Accuracy on the test set: 41%
 ```
-This code computes the Euler characteristic curves for a variety of directions on the training and testing data. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the character in the test set with (around) 41% accuracy.
+This code computes the Euler characteristic curves for a variety of directions on the training and testing data. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the character in the test set with (around) 41% accuracy. It is possible to increase this to over 80% accuracy by increasing the training time. 
 
 # Bibliography
 
