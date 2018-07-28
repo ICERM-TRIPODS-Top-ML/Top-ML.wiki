@@ -98,7 +98,7 @@ Loading the Devanagari data ...
 Analyzing the Devanagari data ...
 Accuracy on the test set: 41%
 ```
-This code computes the Euler characteristic curves for a variety of directions on the training and testing data. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the character in the test set with (around) 41% accuracy. It is possible to increase this to over 80% accuracy by increasing the training time. 
+This code computes the Euler characteristic curves for a variety of directions on the training and testing data. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the character in the test set with (around) 41% accuracy. This is fairly good on a classification task with 46 classes (36 characters and 10 numerical digits), as random guessing would give only 2% accuracy. It is possible to increase our accuracy to over 80% accuracy by increasing the training time. 
 
 # Bibliography
 
