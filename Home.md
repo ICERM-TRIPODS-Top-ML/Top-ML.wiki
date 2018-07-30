@@ -16,7 +16,7 @@ The code in this section is taken and modified from http://scikit-learn.org/stab
 
 ## Clasifying
 
-Classifying is a supervised method in machine learning. Given a collection of labeled data points, how do we build a classifier such that when given a new unlabeled data point, we can predict its label with high accuracy? There are a wide variety of classifying techniques.
+Classifying is a supervised task in machine learning. Given a collection of labeled data points, how do we build a classifier such that when given a new unlabeled data point, we can predict its label with high accuracy? There are a wide variety of classifying techniques.
 
 Open a terminal on your machine, and change directories to the `Top-ML/machine-learning' folder.
 
