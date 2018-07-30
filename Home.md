@@ -50,31 +50,6 @@ You will get a long list of warnings; please ignore those warnings. The code tak
 The first column is the input data, the second column is the output from a K means clustering, the third column is the output from a spectral clustering algorithm, and the third column is the output from an average linkage clustering algorithm.
 
 
-# Persistent homology
-
-We will be using Ripser in this tutorial.
-
-## Ripser in your browser
-
-The easiest way to run Ripser is in a live demo in your browser. Try it out! The webpage is http://live.ripser.org/.
-
-## Ripser on your machine
-
-A more advanced (but very useful) step is to now download Ripser to your machine and to run it locally. This allows you to perform larger computations. You may download the code for Ripser at https://github.com/Ripser/ripser. Ripser is written in C++.
-
-## Ripser with Python
-
-Melissa Mcguirl has written very nice code for using Ripser with Python, which is what we will use in this section. Make sure that ripser is in your Python path.
-
-Change directories to the `Top-ML/persistent-homology` folder. In your terminal, try running the command
-```
-python getBarCodes.py -i examples/ -o ripser_outputs/
-```
-This will take every distance matrix in the folder `examples`, compute the persistent homology barcodes for the Vietoris-Rips complex built on top of this metric space, and print the output barcodes to the folder `ripser_ouptuts`.
-
-# Topological feature vectors
-
-We now give some examples of using topology in order to produce feature vectors for a machine learning task.
 
 # Topological feature vectors - Euler curves
 
@@ -120,6 +95,36 @@ Analyzing the Devanagari data ...
 Accuracy on the test set: 41%
 ```
 This code computes the Euler characteristic curves for a variety of directions on the training and testing data. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the character in the test set with (around) 41% accuracy. This is fairly good on a classification task with 36 classes (36 different characters), as random guessing would give under 3% accuracy. It is possible to increase our accuracy to over 80% accuracy by increasing the training time. 
+
+
+
+# Persistent homology
+
+We will be using Ripser in this tutorial.
+
+## Ripser in your browser
+
+The easiest way to run Ripser is in a live demo in your browser. Try it out! The webpage is http://live.ripser.org/.
+
+## Ripser on your machine
+
+A more advanced (but very useful) step is to now download Ripser to your machine and to run it locally. This allows you to perform larger computations. You may download the code for Ripser at https://github.com/Ripser/ripser. Ripser is written in C++.
+
+## Ripser with Python
+
+Melissa Mcguirl has written very nice code for using Ripser with Python, which is what we will use in this section. Make sure that ripser is in your Python path.
+
+Change directories to the `Top-ML/persistent-homology` folder. In your terminal, try running the command
+```
+python getBarCodes.py -i examples/ -o ripser_outputs/
+```
+This will take every distance matrix in the folder `examples`, compute the persistent homology barcodes for the Vietoris-Rips complex built on top of this metric space, and print the output barcodes to the folder `ripser_ouptuts`.
+
+# Topological feature vectors
+
+We now give some examples of using topology in order to produce feature vectors for a machine learning task.
+
+
 
 # Bibliography
 
