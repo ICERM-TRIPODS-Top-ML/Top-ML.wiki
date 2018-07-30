@@ -26,11 +26,11 @@ In the terminal, try typing the following command.
 python cluster_compare.py
 ```
 
-You should get something like the following image as output!
+You will get a long list of warnings; please ignore those warnings. The code takes less than 30 seconds to run. You should get something like the following image as output!
 
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/cluster_compare.png)
 
-The first column is the input data, the next three columns show a K nearest neighbors classification for different values of K, and the final three columns show Support Vector Machine (SVM) classifiers, with linear, radial, and polynomial kernels.
+The first column is the input data, the second column is the output from a K means clustering, the third column is the output from a spectral clustering algorithm, and the third column is the output from an average linkage clustering algorithm.
 
 ## Clasifying
 
