@@ -106,11 +106,12 @@ We will be using Ripser in this tutorial.
 
 The easiest way to run Ripser is in a live demo in your browser. Try it out! The webpage is http://live.ripser.org/.
 
-For example, at this webpage, enter the following input
+For example, we can use Ripser to compute the persistent homology of the Vietoris-Rips complex of the following 5 points in the plane.
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/houseCoord.png)
+
+At the Ripser live webpage, enter the following input
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_example_input.png)
 The file house_example.txt is in the folder `Top-ML/persistent-homology/distance_matrices'. It is the 5x5 distance matrix corresponding to the following collection of 5 points in the plane. 
-
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/houseCoord.png)
 
 Ripser should give the following output in your browser
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_example_output.png)
