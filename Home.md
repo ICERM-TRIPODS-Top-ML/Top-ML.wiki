@@ -49,24 +49,6 @@ You will get a long list of warnings; please ignore those warnings. The code tak
 
 The first column is the input data, the second column is the output from a K means clustering, the third column is the output from a spectral clustering algorithm, and the third column is the output from an average linkage clustering algorithm.
 
-## Clasifying
-
-Classifying is an unsupervised method in machine learning. Given a collection of labeled data points, how do we build a classifier such that when given a new unlabeled data point, we can predict its label with high accuracy? There are a wide variety of classifying techniques.
-
-Still in the `Top-ML/machine-learning' folder, try typing the following command into the terminal.
-
-```
-python classifier_compare.py
-```
-
-You will get a long list of warnings; please ignore those warnings. The code takes about a second to run. You should get something like the following image as output!
-
-You should get something like the following image as output!
-
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/classifier_compare.png)
-
-The first column is the input data, the next three columns show a K nearest neighbors classification for different values of K, and the final three columns show Support Vector Machine (SVM) classifiers, with linear, radial, and polynomial kernels.
-
 
 # Persistent homology
 
