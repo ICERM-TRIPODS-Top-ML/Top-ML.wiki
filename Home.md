@@ -14,9 +14,29 @@ Installing and running new code is annoying, especially if it is in a language (
 
 The code in this section is taken and modified from http://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html. For further examples of machine learning with scikit-learn, see http://scikit-learn.org/stable/tutorial/basic/tutorial.html and http://scikit-learn.org/stable/user_guide.html.
 
+## Clustering
+
+Clustering is an unsupervised method in machine learning. Given a collection of (unlabeled) data, how do we best divide the data into clusters, where data points within the same cluster are similar to each other? There are a wide variety of clustering techniques, a few of which we visualize now.
+
 Open a terminal on your machine, and change directories to the `Top-ML/machine-learning' folder.
 
 In the terminal, try typing the following command.
+
+```
+python cluster_compare.py
+```
+
+You should get something like the following image as output!
+
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/cluster_compare.png)
+
+The first column is the input data, the next three columns show a K nearest neighbors classification for different values of K, and the final three columns show Support Vector Machine (SVM) classifiers, with linear, radial, and polynomial kernels.
+
+## Clasifying
+
+Classifying is an unsupervised method in machine learning. Given a collection of labeled data points, how do we build a classifier such that when given a new unlabeled data point, we can predict its label with high accuracy? There are a wide variety of classifying techniques.
+
+Still in the `Top-ML/machine-learning' folder, try typing the following command into the terminal.
 
 ```
 python classifier_compare.py
