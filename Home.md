@@ -106,6 +106,15 @@ We will be using Ripser in this tutorial.
 
 The easiest way to run Ripser is in a live demo in your browser. Try it out! The webpage is http://live.ripser.org/.
 
+For example, at this webpage, enter the following input
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_example_input.png)
+The file house_example.txt is in the folder `Top-ML/persistent-homology/distance_matrices'. It is the 5x5 distance matrix corresponding to the following collection of 5 points in the plane. 
+
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/houseCoord.png)
+
+Ripser should give the following output in your browser
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_example_output.png)
+
 ## Ripser on your machine
 
 A more advanced (but very useful) step is to now download Ripser to your machine and to run it locally. This allows you to perform larger computations. You may download the code for Ripser at https://github.com/Ripser/ripser. Ripser is written in C++.
