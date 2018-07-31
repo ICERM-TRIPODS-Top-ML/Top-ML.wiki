@@ -110,12 +110,14 @@ For example, we can use Ripser to compute the persistent homology of the Vietori
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/houseCoord.png)
 
 At the Ripser live webpage, enter the following input
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_example_input.png)
-The file house_example.txt is in the folder `Top-ML/persistent-homology/distance_matrices'. It is the 5x5 distance matrix corresponding to the following collection of 5 points in the plane. 
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_distances_input.png)
+The file house_distances.txt is in the folder `Top-ML/persistent-homology/distance_matrices'. It is the 5x5 distance matrix corresponding to the following collection of 5 points in the plane. 
 
 Ripser should give the following output in your browser
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_example_output.png)
 Note that the 5 connected component merges into one, with merging events happening at scales (the square root of 2) and 2. There is a single 1-dimensional feature, beginning at scale parameter 2 and ending at scale parameter (the square root of 8).
+
+Instead of loading a distance matrix, it is also possible to to load in a set of points in Euclidean space, listed by their Euclidean coordinates.
 
 ## Ripser on your machine
 
