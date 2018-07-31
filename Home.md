@@ -124,6 +124,8 @@ Instead of loading a distance matrix, it is also possible to to load in a set of
 The following example computes the persistent homology barcodes of a _20 x 20_ grid of 400 points on the unit torus _S<sup>1</sup> x S<sup>1</sup>_ in _R<sup>4</sup>_, where a small amount of noise has been added to each point. Only a subset of the intervals are shown below
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output0.png)
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output1.png)
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output2.png)
+Note that the long barcodes recover the homology of the torus, with a single connected component, with two 1-dimensional holes, and with a single 2-dimensional hole.
 
 ## Ripser on your machine
 
@@ -137,7 +139,7 @@ Change directories to the `Top-ML/persistent-homology` folder. In your terminal,
 ```
 python getBarCodes.py -i examples/ -o ripser_outputs/
 ```
-This will take every distance matrix in the folder `examples`, compute the persistent homology barcodes for the Vietoris-Rips complex built on top of this metric space, and print the output barcodes to the folder `ripser_ouptuts`.
+This will take every distance matrix in the folder `examples`, compute the persistent homology barcodes for the Vietoris-Rips complex built on top of this metric space, and print the output barcodes to the folder `ripser_outputs`.
 
 # Topological feature vectors
 
