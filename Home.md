@@ -19,7 +19,7 @@ The code in this section is taken and modified from http://scikit-learn.org/stab
 
 Classifying is a supervised task in machine learning. Given a collection of labeled data points, how do we build a classifier such that when given a new unlabeled data point, we can predict its label with high accuracy? There are a wide variety of classifying techniques.
 
-Open a terminal on your machine, and change directories to the `Top-ML/machine-learning' folder.
+Open a terminal on your machine, and change directories to the `Top-ML/machine-learning` folder.
 
 In the terminal, try typing the following command.
 
@@ -39,7 +39,7 @@ The first column is the input data, the next three columns show a K nearest neig
 
 Clustering is an unsupervised method in machine learning. Given a collection of (unlabeled) data, how do we best divide the data into clusters, where data points within the same cluster are similar to each other? There are a wide variety of clustering techniques, a few of which we visualize now.
 
-Still in the `Top-ML/machine-learning' folder, try typing the following command into the terminal.
+Still in the `Top-ML/machine-learning` folder, try typing the following command into the terminal.
 ```
 python cluster_compare.py
 ```
@@ -112,7 +112,7 @@ For example, we can use Ripser to compute the persistent homology of the Vietori
 
 At the Ripser live webpage, enter the following input
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_distances_input.png)
-The file house_distances.txt is in the folder `Top-ML/persistent-homology/distance_matrices'. It is the 5x5 distance matrix corresponding to the following collection of 5 points in the plane. 
+The file house_distances.txt is in the folder `Top-ML/persistent-homology/distance_matrices`. It is the 5x5 distance matrix corresponding to the following collection of 5 points in the plane. 
 
 Ripser should give the following output in your browser
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_example_output.png)
