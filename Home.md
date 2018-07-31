@@ -72,9 +72,9 @@ This command takes around two minutes to run. You should git output like the fol
 ```
 Loading the MNIST data ...
 Analyzing the MNIST data ...
-Accuracy on the test set: 81%
+Accuracy on the test set: 86%
 ```
-This code computes the Euler characteristic curves for a variety of directions on the MNIST training and testing data. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the digit in the test set with (around) 81% accuracy. It is possible to increase this to over 90% accuracy by increasing the training time. It is important to note that this is nowhere near the state-of-the-art; it is not difficult to find classifiers on the MNIST data set that achieve an accuracy within a few percentage points of 100%!
+This code computes the Euler characteristic curves for three directions on the MNIST training and testing data, using 200 training images and 100 testing images. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the digit in the test set with (around) 76% accuracy. It is possible to increase this to over 90% accuracy by increasing the training time and adding directions. It is important to note that this is nowhere near the state-of-the-art; it is not difficult to find classifiers on the MNIST data set that achieve an accuracy within a few percentage points of 100%!
 
 ## Devanagari Example
 
@@ -93,9 +93,9 @@ This command takes around five minutes to run. You should git output like the fo
 ```
 Loading the Devanagari data ...
 Analyzing the Devanagari data ...
-Accuracy on the test set: 41%
+Accuracy on the test set: 76%
 ```
-This code computes the Euler characteristic curves for a variety of directions on the training and testing data. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the character in the test set with (around) 41% accuracy. This is fairly good on a classification task with 36 classes (36 different characters), as random guessing would give under 3% accuracy. It is possible to increase our accuracy to over 80% accuracy by increasing the training time. 
+This code computes the Euler characteristic curves for 12 directions, 10 training images and 5 testing images per letter. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the character in the test set with (around) 76% accuracy. This is fairly good on a classification task with 36 classes (36 different characters), as random guessing would give under 3% accuracy. It is possible to increase our accuracy to over 80% accuracy by increasing the training time.
 
 
 
