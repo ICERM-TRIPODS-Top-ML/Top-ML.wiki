@@ -109,6 +109,7 @@ The easiest way to run Ripser is in a live demo in your browser. Try it out! The
 
 For example, we can use Ripser to compute the persistent homology of the Vietoris-Rips complex of the following 5 points in the plane.
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/houseCoord.png)
+
 The file house_distances.txt is in the folder `Top-ML/persistent-homology/distance_matrices`. It is the 5x5 distance matrix corresponding to the following collection of 5 points in the plane; the entries of this file are
 ```
 0, 2.0000, 2.8284, 2.0000, 3.1623
@@ -133,6 +134,20 @@ The following example computes the persistent homology barcodes of a _20 x 20_ g
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output1.png)
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output2.png)
 Note that the long barcodes (roughly between scale parameter 0.7 and 1.5) recover the homology of the torus, with a single connected component, with two 1-dimensional holes, and with a single 2-dimensional hole.
+
+_Exercise_:
+Write a Python script that will select _n_ even-spaced points from the unit circle in the plane. Compute the persistent homology of the Vietoris-Rips complex of 4 points, 6, 9, 12, 15 points, and 20 equally spaced points. We suggest including simplices up to dimension 4 to start.
+
+_Exercise_:
+Find a planar dataset _Z_ in _R<sup>2</sup>_ and a filtration value _t_ such that _VR(Z,t)_ has nonzero _Betti<sub>2</sub>_. Build a Vietoris-Rips stream to confirm your answer. 
+
+_Exercise_:
+Find a planar dataset _Z_ in _R<sup>2</sup>_ and a filtration value _t_ such that _VR(Z,t)_ has nonzero _Betti<sub>6</sub>_. When building a Vietoris-Rips stream to confirm your answer, don't forget to choose _d<sub>max</sub> = 7_. 
+
+_Exercise_:
+Let _X_ be the 8 vertices of the cube in _R<sup>3</sup>_: _X={(&plusmn;1, &plusmn;1, &plusmn;1)}_. Equip _X_ with the Euclidean metric. Compute the persistent homology of the Vietoris-Rips complex of _X_. Include simplices up to dimension 7 (i.e. all possible simplices).
+
+Do you get ever homology above dimension 2?
 
 ## Ripser on your machine
 
