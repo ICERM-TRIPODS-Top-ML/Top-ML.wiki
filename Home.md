@@ -125,7 +125,7 @@ The following example computes the persistent homology barcodes of a _20 x 20_ g
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output0.png)
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output1.png)
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output2.png)
-Note that the long barcodes recover the homology of the torus, with a single connected component, with two 1-dimensional holes, and with a single 2-dimensional hole.
+Note that the long barcodes (roughly between scale parameter 0.7 and 1.5) recover the homology of the torus, with a single connected component, with two 1-dimensional holes, and with a single 2-dimensional hole.
 
 ## Ripser on your machine
 
