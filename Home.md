@@ -107,6 +107,8 @@ We will be using Ripser in this tutorial.
 
 The easiest way to run Ripser is in a live demo in your browser. Try it out! The webpage is http://live.ripser.org/.
 
+### House example - distance matrix
+
 For example, we can use Ripser to compute the persistent homology of the Vietoris-Rips complex of the following 5 points in the plane.
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/houseCoord.png)
 
@@ -126,14 +128,32 @@ Ripser should give the following output in your browser
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_example_output.png)
 Note that the 5 connected component merges into one, with merging events happening at scales (the square root of 2) and 2. There is a single 1-dimensional feature, beginning at scale parameter 2 and ending at scale parameter (the square root of 8).
 
+### House example - point cloud
+
 Instead of loading a distance matrix, it is also possible to to load in a set of points in Euclidean space, listed by their Euclidean coordinates. See for example the file house_points.txt in the folder `Top-ML/persistent-homology/point_clouds`. It is the 5x2 matrix corresponding to the same collection of 5 points in the plane. To input a point cloud in Ripser live, simply select the option `point cloud` instead of `distance matrix`. You will get the same output as above!
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_points_input.png)
 
-The following example computes the persistent homology barcodes of a _20 x 20_ grid of 400 points on the unit torus _S<sup>1</sup> x S<sup>1</sup>_ in _R<sup>4</sup>_, where a small amount of noise has been added to each point. Only a subset of the intervals are shown below
+### Torus example
+
+The following example computes the persistent homology barcodes of a _20 x 20_ grid of 400 points on the unit torus _S<sup>1</sup> x S<sup>1</sup>_ in _R<sup>4</sup>_, where a small amount of noise has been added to each point. Only a subset of the intervals are shown below.
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output0.png)
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output1.png)
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output2.png)
 Note that the long barcodes (roughly between scale parameter 0.7 and 1.5) recover the homology of the torus, with a single connected component, with two 1-dimensional holes, and with a single 2-dimensional hole.
+
+### Sphere example, with a python script to create the points
+
+Change directory to `Top-ML/persistent-homology`. Enter the following command into the terminal.
+```python sphere_points.py```
+This is a Python script that samples 500 points from the unit sphere _S<sup>2</sup>_ in _R<sup>3</sup>_, and then saves the point cloud to the text file `sphere_points.txt` in the folder `point_clouds`.
+
+We can compute the persistent homology barcodes in Ripser. So that the computation finishes, we have asked Ripser to compute only up to scale parameter 1.2 (one can compute larger examples after downloading Ripser to one's machine, as in the following section). Only a subset of the intervals are shown below.
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/sphere_points_output0.png)
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/sphere_points_output1.png)
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/sphere_points_output2.png)
+Note that the long barcodes (roughly between scale parameter 0.55 and 1.2) recover the homology of the 2-sphere, with a single connected component, with no 1-dimensional holes, and with a single 2-dimensional hole.
+
+### Exercises
 
 _Exercise_:
 Write a Python script that will select _n_ even-spaced points from the unit circle in the plane. Compute the persistent homology of the Vietoris-Rips complex of 4 points, 6, 9, 12, 15 points, and 20 equally spaced points. We suggest including simplices up to dimension 4 to start.
@@ -148,9 +168,6 @@ _Exercise_:
 Let _X_ be the 8 vertices of the cube in _R<sup>3</sup>_: _X={(&plusmn;1, &plusmn;1, &plusmn;1)}_. Equip _X_ with the Euclidean metric. Compute the persistent homology of the Vietoris-Rips complex of _X_. Include simplices up to dimension 7 (i.e. all possible simplices).
 
 Do you get ever homology above dimension 2?
-
-_Exercise_:
-Write a Python script that selects 1,000 random points from the unit sphere _S<sup>2</sup>_ in _R<sup>3</sup>_. Use Ripser to compute the persistent homology of this metric space.
 
 _Exercise_:
 One way to produce a torus is to take a square _[0, 1] x [0, 1]_ and then identify opposite sides. This is called a flat torus. More explicitly, the flat torus is the quotient space _([0, 1] x [0, 1]) / ~_, where _(0, y) ~ (1, y)_ for all _y_ in _[0, 1]_ and where _(x, 0) ~ (x, 1)_ for all _x_ in _[0, 1]_. The Euclidean metric on _[0, 1] x [0, 1]_ induces a metric on the flat torus. For example, in the induced metric on the flat torus, the distance between _(0, 1/2)_ and _(1, 1/2)_ is zero, since these two points are identified. The distance between _(1/10, 1/2)_ and _(9/10, 1/2)_ is _2/10_, by passing through the point _(0, 1/2) ~ (1, 1/2)_.
