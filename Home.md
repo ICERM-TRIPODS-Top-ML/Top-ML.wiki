@@ -1,7 +1,7 @@
 # Introduction
 
 This tutorial accompanies the TRIPODS Summer Bootcamp: Topology and Machine Learning, https://icerm.brown.edu/tripods/tri18-2-tml/
-It was written by Henry Adams, Melissa McGuirl, and Yitzchak Solomon. It relies on code from sci-kit-learn (http://scikit-learn.org/stable/), Ripser (https://github.com/Ripser/ripser), and a variety of other places, referenced throughout the text.
+It was written by Henry Adams, Melissa McGuirl, and Yitzchak Solomon. It relies on code from scikit-learn (http://scikit-learn.org/stable/), Ripser (https://github.com/Ripser/ripser), and a variety of other places, referenced throughout the text.
 
 If you code up a cool related example, please let us know and we may add it to this repository!
 
