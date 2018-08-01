@@ -85,7 +85,7 @@ Run: 100% |||||||||||||||||||||||||||||||||||||||||||||||||| Time: 0:00:00   4.5
 Complete!
 Accuracy on the test set: 86%
 ```
-This code computes the Euler characteristic curves for three directions on the MNIST training and testing data, using 200 training images and 100 testing images. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the digit in the test set with (around) 86% accuracy. It is possible to increase this to over 90% accuracy by increasing the training time and adding directions. It is important to note that this is nowhere near the state-of-the-art; it is not difficult to find classifiers on the MNIST data set that achieve an accuracy within a few percentage points of 100%!
+This code computes the Euler characteristic curves for three directions on the MNIST training and testing data, using 200 training images and 100 testing images. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the digit in the test set with (around) 86% accuracy. It is possible to improve this to over 90% accuracy by increasing the training time and adding directions. It is important to note that this is nowhere near the state-of-the-art; it is not difficult to find classifiers on the MNIST data set that achieve an accuracy within a few percentage points of 100%!
 
 ## Devanagari Example
 
@@ -102,11 +102,21 @@ python devanagari.py
 To get the above command to work, you first may need to install the imageo and progressbar packages, perhaps via the commands `pip install imageo` and `pip install progressbar` (potentially with a sudo out front, if you are daring, depending on your permissions).
 This command takes around five minutes to run. You should git output like the following.
 ```
-Loading the Devanagari data ...
-Analyzing the Devanagari data ...
-Accuracy on the test set: 76%
+Generating EC for Test Set
+Run: 100% |||||||||||||||||||||||||||||||||||||||||||||||||| Time: 0:00:36   5.00  B/s
+Complete!
+Generating EC for Train Set
+Run: 100% |||||||||||||||||||||||||||||||||||||||||||||||||| Time: 0:00:58   6.13  B/s
+Complete!
+Computing mutual distances...
+Run: 100% |||||||||||||||||||||||||||||||||||||||||||||||||| Time: 0:00:14  12.84  B/s
+Complete!
+Generating labels...
+Run: 100% |||||||||||||||||||||||||||||||||||||||||||||||||| Time: 0:00:00   3.32 kB/s
+Complete!
+Accuracy on the test set: 0.76%
 ```
-This code computes the Euler characteristic curves for 12 directions, 10 training images and 5 testing images per letter. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the character in the test set with (around) 76% accuracy. This is fairly good on a classification task with 36 classes (36 different characters), as random guessing would give under 3% accuracy. It is possible to increase our accuracy to over 80% accuracy by increasing the training time.
+This code computes the Euler characteristic curves for 12 directions, 10 training images and 5 testing images per letter. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the character in the test set with (around) 76% accuracy. This is fairly good on a classification task with 36 classes (36 different characters), as random guessing would give under 3% accuracy. It is possible to improve our accuracy to over 80% accuracy by increasing the training time.
 
 
 
