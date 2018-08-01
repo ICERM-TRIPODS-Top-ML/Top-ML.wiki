@@ -11,7 +11,7 @@ The code in this repository is written in Python.
 
 Installing and running new code is annoying, especially if it is in a language (perhaps Python) that is unfamiliar to you. Nevertheless, we believe that it is extremely important for all practitioners of machine learning to have some exposure to Python. For this reason, the time you spend getting python running on your machine is time well spent, even though this can feel like a frustrating investment of time.
 
-We recommend Python 2.7.15 (https://www.python.org/downloads/release/python-2715/).
+We recommend Python 2.7.15 (https://www.python.org/downloads/release/python-2715/), but expect the code to work with other versions of Python as well.
 
 # Machine learning
 
