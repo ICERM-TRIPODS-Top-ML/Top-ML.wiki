@@ -54,7 +54,7 @@ The first column is the input data, the second column is the output from a K mea
 
 # Topological feature vectors - Euler curves
 
-This section contains python code to use the SECT (Smooth Euler Characteristic Transform) to compare images. For some theoretical results on the SECT, see: https://arxiv.org/pdf/1611.06818.pdf.
+This section contains python code to use the SECT (Smooth Euler Characteristic Transform) to compare images. For some theoretical results on the SECT, please see the paper "Functional data analysis using a topological summary statistic: The smooth Euler characteristic transform" at (https://arxiv.org/pdf/1611.06818.pdf) by Crawford, Monod, Chen, Mukherjee, and Rabadan.
 
 ## MNIST Example
 
