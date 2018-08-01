@@ -54,7 +54,7 @@ The first column is the input data, the second column is the output from a K mea
 
 # Topological feature vectors - Euler curves
 
-This section contains python code to use the SECT (Smooth Euler Characteristic Transform) to compare images. For some theoretical results on the SECT, please see the paper "Functional data analysis using a topological summary statistic: The smooth Euler characteristic transform" at (https://arxiv.org/pdf/1611.06818.pdf) by Crawford, Monod, Chen, Mukherjee, and Rabadan.
+This section contains python code to use the SECT (Smooth Euler Characteristic Transform) to compare images. For some theoretical results on the SECT, please see the paper _Functional data analysis using a topological summary statistic: The smooth Euler characteristic transform_ at (https://arxiv.org/pdf/1611.06818.pdf) by Crawford, Monod, Chen, Mukherjee, and Rabadan.
 
 ## MNIST Example
 
@@ -210,6 +210,8 @@ We now give some examples of using topology in order to produce feature vectors 
 M. A. Armstrong. _Basic Topology_. Springer, New York, Berlin, 1983.
 
 G. Carlson, T. Ishkhanov, V. de Silva, and A. Zomorodian. On the local behavior of spaces of natural images. _Int. J. Computer Vision_, 76:1-12, 2008.
+
+L. Crawford, A. Monod, A. X. Chen, S. Mukherjee, and R. Rabadan. Functional data analysis using a topological summary statistic: The smooth Euler characteristic transform. arXiv: https://arxiv.org/abs/1611.06818, 2017.
 
 F. Chazal, V. de Silva, and S. Oudot. Persistence stability for geometric complexes. _Geometriae Dedicata_,
 pages 1-22, 2013.
