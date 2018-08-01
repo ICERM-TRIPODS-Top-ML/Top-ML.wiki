@@ -71,8 +71,18 @@ python mnist.py
 To get the above command to work, you first may need to install the progressbar package, perhaps via the command  `pip install progressbar` (potentially with a sudo out front, if you are daring, depending on your permissions).
 This command takes around two minutes to run. You should git output like the following.
 ```
-Loading the MNIST data ...
-Analyzing the MNIST data ...
+Generating EC for Test Set
+Run: 100% |||||||||||||||||||||||||||||||||||||||||||||||||| Time: 0:00:05  17.79  B/s
+Complete!
+Generating EC for Train Set
+Run: 100% |||||||||||||||||||||||||||||||||||||||||||||||||| Time: 0:00:12  16.61  B/s
+Complete!
+Computing mutual distances...
+Run: 100% |||||||||||||||||||||||||||||||||||||||||||||||||| Time: 0:00:12   7.83  B/s
+Complete!
+Generating labels...
+Run: 100% |||||||||||||||||||||||||||||||||||||||||||||||||| Time: 0:00:00   4.58 kB/s
+Complete!
 Accuracy on the test set: 86%
 ```
 This code computes the Euler characteristic curves for three directions on the MNIST training and testing data, using 200 training images and 100 testing images. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the digit in the test set with (around) 76% accuracy. It is possible to increase this to over 90% accuracy by increasing the training time and adding directions. It is important to note that this is nowhere near the state-of-the-art; it is not difficult to find classifiers on the MNIST data set that achieve an accuracy within a few percentage points of 100%!
