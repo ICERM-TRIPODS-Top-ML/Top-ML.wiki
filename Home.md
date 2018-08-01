@@ -223,13 +223,19 @@ This will take every distance matrix in the folder `distance_matrices`, compute 
 
 # Topological feature vectors
 
-We now give some examples of using topology in order to produce feature vectors for a machine learning task.
+We now give further examples of using topology (and in particular persistent homology) in order to produce feature vectors for a machine learning task.
+
+One example is persistence landscapes (Bubenik 2015). A second example is persistence images (Adams et al 2017), with Python code available at https://gitlab.com/csu-tda/PersistenceImages or https://github.com/scikit-tda/persim, and with Matlab code available at https://github.com/CSU-TDA/PersistenceImages.
 
 
 
 # Bibliography
 
+H. Adams, S. Chepushtanova, T. Emerson, E. Hanson, M. Kirby, F. Motta, R. Neville, C. Peterson, P. Shipman, L. Ziegelmeier. Persistence images: A stable vector representation of persistent homology. _Journal of Machine Learning Research_, 18:1-35, 2017.
+
 M. A. Armstrong. _Basic Topology_. Springer, New York, Berlin, 1983.
+
+P. Bubenik. Statistical topological data analysis using persistence landscapes. _Journal of Machine Learning Research_, 16:77-10, 2015.
 
 G. Carlson, T. Ishkhanov, V. de Silva, and A. Zomorodian. On the local behavior of spaces of natural images. _Int. J. Computer Vision_, 76:1-12, 2008.
 
