@@ -85,7 +85,7 @@ Run: 100% |||||||||||||||||||||||||||||||||||||||||||||||||| Time: 0:00:00   4.5
 Complete!
 Accuracy on the test set: 86%
 ```
-This code computes the Euler characteristic curves for three directions on the MNIST training and testing data, using 200 training images and 100 testing images. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the digit in the test set with (around) 76% accuracy. It is possible to increase this to over 90% accuracy by increasing the training time and adding directions. It is important to note that this is nowhere near the state-of-the-art; it is not difficult to find classifiers on the MNIST data set that achieve an accuracy within a few percentage points of 100%!
+This code computes the Euler characteristic curves for three directions on the MNIST training and testing data, using 200 training images and 100 testing images. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the digit in the test set with (around) 86% accuracy. It is possible to increase this to over 90% accuracy by increasing the training time and adding directions. It is important to note that this is nowhere near the state-of-the-art; it is not difficult to find classifiers on the MNIST data set that achieve an accuracy within a few percentage points of 100%!
 
 ## Devanagari Example
 
