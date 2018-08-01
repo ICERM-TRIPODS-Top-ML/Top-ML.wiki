@@ -168,6 +168,8 @@ Change directory to `Top-ML/persistent-homology`. Enter the following command in
 ```python sphere_points.py```
 This is a Python script that samples 500 points from the unit sphere _S<sup>2</sup>_ in _R<sup>3</sup>_, and then saves the point cloud to the text file `sphere_points.txt` in the folder `point_clouds`.
 
+(If you don't have Python running yet, the file `sphere_points.txt` should already be present in your folder `point_clouds`, and so you can just start from this step and feed those points into Ripser.)
+
 We can compute the persistent homology barcodes in Ripser. So that the computation finishes, we have asked Ripser to compute only up to scale parameter 1.2 (one can compute larger examples after downloading Ripser to one's machine, as in the following section). Only a subset of the intervals are shown below.
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/sphere_points_output0.png)
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/sphere_points_output1.png)
