@@ -213,9 +213,10 @@ A more advanced (but very useful) step is to now download Ripser to your machine
 
 ## Ripser with Python
 
-Melissa Mcguirl has written very nice code for using Ripser with Python, which is what we will use in this section. Make sure that ripser is in your Python path.
+Melissa Mcguirl has written very nice code for using Ripser with Python, which is what we will use in this section.
 
-Change directories to the `Top-ML/persistent-homology` folder. In your terminal, try running the command
+Change directories to the `Top-ML/persistent-homology` folder. Copy the Ripser executable into this folder (or alternatively, make sure that ripser is in your Python path, and then in line 45 of `getBarCodes.py`, change "./ripser
+ to "ripser"). In your terminal, try running the command
 ```
 python getBarCodes.py -i distance_matrices/ -o ripser_outputs/
 ```
