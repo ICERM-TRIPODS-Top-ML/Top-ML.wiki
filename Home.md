@@ -126,7 +126,7 @@ We will be using Ripser in this tutorial.
 
 ## Ripser in your browser
 
-The easiest way to run Ripser is in a live demo in your browser. Try it out! The webpage is http://live.ripser.org/.
+The easiest way to run Ripser is in a live demo in your browser, for which no instalation (and in particular, no Python) is required. Try it out! The webpage is http://live.ripser.org/.
 
 ### House example - distance matrix
 
