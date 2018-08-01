@@ -68,7 +68,7 @@ Change directories to this same `euler-curves` folder. In your terminal, try run
 ```
 python mnist.py
 ```
-To get the above command to work, you first may need to install the progressbar packages, perhaps via the command  `pip install progressbar` (potentially with a sudo out front, if you are daring, depending on your permissions).
+To get the above command to work, you first may need to install the progressbar package, perhaps via the command  `pip install progressbar` (potentially with a sudo out front, if you are daring, depending on your permissions).
 This command takes around two minutes to run. You should git output like the following.
 ```
 Loading the MNIST data ...
