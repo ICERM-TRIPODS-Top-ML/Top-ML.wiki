@@ -99,7 +99,7 @@ In your terminal, try running the command
 ```
 python devanagari.py
 ```
-To get the above command to work, you first may need to install the imageo and progressbar packages, perhaps via the commands `pip install imageo` and `pip install progressbar` (potentially with a sudo out front, if you are daring, depending on your permissions).
+To get the above command to work, you first may need to install the imageio and progressbar packages, perhaps via the commands `pip install imageio` and `pip install progressbar` (potentially with a sudo out front, if you are daring, depending on your permissions).
 This command takes around five minutes to run. You should git output like the following.
 ```
 Generating EC for Test Set
