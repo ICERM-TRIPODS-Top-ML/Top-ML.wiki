@@ -297,7 +297,7 @@ There are by now a wide variety of ways to incorporate persistent homology infor
 
 ## Persistence landscpaes
 
-One example is persistence landscapes (Bubenik 2015). Some code is available (as described at Bubenik & Dlotko 2017) at https://www.math.upenn.edu/~dlotko/persistenceLandscape.html.
+One example is persistence landscapes (Bubenik 2015). Code is available (as described at Bubenik & Dlotko 2017) at https://www.math.upenn.edu/~dlotko/persistenceLandscape.html, and persistence landscapes are also implementable in R-TDA (https://rdrr.io/cran/TDA/man/landscape.html).
 
 ## Persistence images
 
