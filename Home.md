@@ -322,12 +322,13 @@ In the above table, PD means the persistence diagram equipped with either the _L
 Note, you may need to create a Kaggle account to access the data (it's free!). 
 
 Can we classify images?
-Note, using SciPy, we can apply scipy.ndimage.imread to read in image data into Python. 
 
 * Try classifying or clustering monkeys with this dataset: https://www.kaggle.com/slothkong/10-monkey-species
 * Try classifying or clustering flowers with this dataset: https://www.kaggle.com/alxmamaev/flowers-recognition
 * Try classifying or clustering the ASL alphabet with this dataset: https://www.kaggle.com/grassknoted/asl-alphabet
 * Try classifying or clustering fruit with this dataset: https://www.kaggle.com/moltean/fruits
+
+Using SciPy, we can apply scipy.ndimage.imread (https://docs.scipy.org/doc/scipy-0.13.0/reference/generated/scipy.ndimage.imread.html) to read in image data into Python. 
 
 
 # Bibliography
