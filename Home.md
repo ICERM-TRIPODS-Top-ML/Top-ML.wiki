@@ -254,6 +254,8 @@ Your task is to use machine learning to distinguish these six classes from each 
 
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/table1.png)
 
+In the above table, PD means the persistence diagram equipped with either the _L<sup>1</sup>_ (1-Wasserstein), _L<sup>2</sup>_ (2-Wasserstein), or sup (bottleneck) metrics. PL means the persistence landscape, equipped with either the _L<sup>1</sup>_, _L<sup>2</sup>_, or sup metric. PI means the persistence image, equipped with either the _L<sup>1</sup>_, _L<sup>2</sup>_, or sup metric. But you should develop your own techniques for turning barcodes into feature vectors, and see how they compare!
+
 
 # Bibliography
 
