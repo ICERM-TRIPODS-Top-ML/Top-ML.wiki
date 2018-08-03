@@ -222,11 +222,17 @@ python getBarCodes.py -i distance_matrices/ -o ripser_outputs/
 ```
 This will take every distance matrix in the folder `distance_matrices`, compute the persistent homology barcodes for the Vietoris-Rips complex built on top of this metric space, and print the output barcodes to the folder `ripser_outputs`.
 
-# Topological feature vectors
+# Topological feature vectors - persistent homology and machine learning
 
-We now give further examples of using topology (and in particular persistent homology) in order to produce feature vectors for a machine learning task.
+There are by now a wide variety of ways to incorporate persistent homology information into feature vectors for a machine learning task (Adams et al 2017, Bubenik 2015, Carriere & Bauer 2018, Chazal & Divol 2018, Chevyrev et al 2018, Di Fabio & Ferri 2015, Hofer et al 2017, Kalisnik 2018, Reininghaus et al 2015, Skraba 2018). We tersely describe a few of these approaches.
 
-One example is persistence landscapes (Bubenik 2015). A second example is persistence images (Adams et al 2017), with Python code available at https://github.com/scikit-tda/persim (Persims by Nathaniel Saul) or https://gitlab.com/csu-tda/PersistenceImages (by Francis Motta), and with Matlab code available at https://github.com/CSU-TDA/PersistenceImages.
+## Persistence landscpaes
+
+One example is persistence landscapes (Bubenik 2015). 
+
+## Persistence images
+
+A second example is persistence images (Adams et al 2017), with Python code available at https://github.com/scikit-tda/persim (Persims by Nathaniel Saul) or https://gitlab.com/csu-tda/PersistenceImages (by Francis Motta), and with Matlab code available at https://github.com/CSU-TDA/PersistenceImages.
 
 We'll attempt to describe how to compute persistence images using the Jupyter notebooks accompanying Nathaniel Saul's Persim code (https://github.com/scikit-tda/persim). First, download the Persim code. Second, install Jupyter (http://jupyter.org/install.html), perhaps using Anaconda as described in that link. Open a new terminal (this is often required after new installations) and in that terminal, try the command
 ```jupyter notebook```
