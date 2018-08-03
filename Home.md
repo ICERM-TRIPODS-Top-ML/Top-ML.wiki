@@ -281,6 +281,16 @@ python getBarCodes.py -i distance_matrices/ -o ripser_outputs/
 ```
 This will take every distance matrix in the folder `distance_matrices`, compute the persistent homology barcodes for the Vietoris-Rips complex built on top of this metric space, and print the output barcodes to the folder `ripser_outputs`.
 
+The command
+```
+python separateRipser.py -i ripser_outputs/ -o barcodes/
+```
+then separates the ripser output into barcode intervals separated by dimension, and the command
+```
+python plotpd.py -i barcodes/ -o ./
+```
+then plots the corresponding persistence diagrams in your current directory.
+
 # Topological feature vectors - persistent homology and machine learning
 
 There are by now a wide variety of ways to incorporate persistent homology information into feature vectors for a machine learning task (Adcock et al 2016, Adams et al 2017, Bendich et al 2016, Bubenik 2015, Bubenik & Dlotko 2016, Carriere et al 2015, Carriere & Bauer 2018, Chazal & Divol 2018, Chen et al 2015, Chevyrev et al 2018, Chung et al 2009, Di Fabio & Ferri 2015, Hofer et al 2017, Kalisnik 2018, Reininghaus et al 2015, Skraba 2018, Topaz et al 2015, Zeppelzauer et al 2016). We tersely describe a few of these approaches.
