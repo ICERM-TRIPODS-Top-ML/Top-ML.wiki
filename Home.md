@@ -54,9 +54,9 @@ The first column is the input data, the second column is the output from a K mea
 ## Exercises 
 ### Classification algorithms (supervised learning)
 
-1. Read through classifier compare.py and understand what is is doing.
+1. Read through `classifier_compare.py` and understand what is is doing.
 
-2. Run the code by typing `python classifier compare.py` into your terminal window. What do you observe? Comment on how each algorithm works on the different data sets. Why do some algorithms work better on some data sets than others? Also note the accuracy of each algorithm is specified in the bottom right corner of each plot.
+2. Run the code by typing `python classifier_compare.py` into your terminal window. What do you observe? Comment on how each algorithm works on the different data sets. Why do some algorithms work better on some data sets than others? Also note the accuracy of each algorithm is specified in the bottom right corner of each plot.
 
 3. Modify the code to test the following:
 * K-nearest neighbor with K = 2
@@ -84,9 +84,9 @@ Come up with your own custom kernel and apply it to a data set of your choice. H
 
 ### Clustering algorithms (unsupervised learning)
 
-1. Read through cluster compare.py and understand what is is doing.
+1. Read through `cluster_compare.py` and understand what is is doing.
 
-2. Run the code by typing `python cluster compare.py` into your terminal window. What do you observe? Comment on how each algorithm works on the different data sets. Why do some algorithms work better on some data sets than others? Also note the computation time of each algorithm is specified in the bottom right corner of each plot.
+2. Run the code by typing `python cluster_compare.py` into your terminal window. What do you observe? Comment on how each algorithm works on the different data sets. Why do some algorithms work better on some data sets than others? Also note the computation time of each algorithm is specified in the bottom right corner of each plot.
 
 3. Increase the noise in the construction of the moon and circle data sets and re-run the code. What do you notice?
 
