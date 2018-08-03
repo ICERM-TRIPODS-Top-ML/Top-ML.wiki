@@ -244,10 +244,18 @@ P. Bubenik. Statistical topological data analysis using persistence landscapes. 
 
 G. Carlson, T. Ishkhanov, V. de Silva, and A. Zomorodian. On the local behavior of spaces of natural images. _Int. J. Computer Vision_, 76:1-12, 2008.
 
+M. Carriere, U. Bauer. On the metric distortion of embedding persistence diagrams into reproducing kernel Hilbert spaces. arXiv:1806.06924, 2018
+
 L. Crawford, A. Monod, A. X. Chen, S. Mukherjee, and R. Rabadan. Functional data analysis using a topological summary statistic: The smooth Euler characteristic transform. arXiv: https://arxiv.org/abs/1611.06818, 2017.
 
 F. Chazal, V. de Silva, and S. Oudot. Persistence stability for geometric complexes. _Geometriae Dedicata_,
 pages 1-22, 2013.
+
+F. Chazal and V. Divol. The density of expected persistence diagrams and its kernel based estimation. arXiv:1802.10457, 2018.
+
+I. Chevyrev, V. Nanda, H. Oberhauser. Persistence paths and signature features in topological data analysis. arXiv:1806.00381, 2018.
+
+B. Di Fabio and M. Ferri. Comparing persistence diagrams through complex vectors. In _International Conference on Image Analysis and Processing_, LNCS 9279, pages 294-305, 2015.
 
 H. Edelsbrunner and J. Harer. _Computational Topology: An Introduction_. American Mathematical Society, Providence, 2010.
 
@@ -255,9 +263,17 @@ H. Edelsbrunner, D. Letscher, and A. Zomorodian. Topological persistence and sim
 
 A. Hatcher. _Algebraic Topology_. Cambridge University Press, Cambridge, 2002.
 
+C. Hofer, R. Kwit, M. Niethammer, and A. Uhl. Deep learning with topological signatures. In _Advances in Neural Information Processing Systems_, pages 1634-1644, 2017.
+
+S. Kalisnik. Tropical coordinates on the space of persistence barcodes. In _Foundations of Computational Mathematics_, pages 1-29, 2018.
+
 S. Martin and J. P. Watson. Non-manifold surface reconstruction from high-dimensional point cloud data. _Computational Geometry_, 44:427-441, 2011.
 
 S. Martin, A. Thompson, E. A. Coutsias, and J. P. Watson. Topology of cyclo-octane energy landscape. _Journal of Chemical Physics_, 132: 234115, 2010.
+
+J. Reininghaus, S. Huber, U. Bauer, and R. Kwitt. A stable multi-scale kernel for topological machine learning. In _Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition_, pages 4741-4748, 2015.
+
+P. Skraba. Persistent homology and machine learning. _Informatica_, 24(2), 2018.
 
 A. Zomorodian. _Advances in Applied and Computational Topology_. American Mathematical Society, 2012.
 
