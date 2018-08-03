@@ -315,6 +315,18 @@ Your task is to use machine learning to distinguish these six classes from each 
 
 In the above table, PD means the persistence diagram equipped with either the _L<sup>1</sup>_ (1-Wasserstein), _L<sup>2</sup>_ (2-Wasserstein), or sup (bottleneck) metrics. PL means the persistence landscape, equipped with either the _L<sup>1</sup>_, _L<sup>2</sup>_, or sup metric. PI means the persistence image, equipped with either the _L<sup>1</sup>_, _L<sup>2</sup>_, or sup metric. But you should develop your own techniques for turning barcodes into feature vectors, and see how they compare!
 
+## Other datasets to explore
+
+Note, you may need to create a Kaggle account to access the data (it's free!). 
+
+Can we classify images?
+Note, using SciPy, we can apply scipy.ndimage.imread to read in image data into Python. 
+
+* Try classifying or clustering monkeys with this dataset: ![](https://www.kaggle.com/slothkong/10-monkey-species)
+* Try classifying or clustering flowers with this dataset: ![](https://www.kaggle.com/alxmamaev/flowers-recognition)
+* Try classifying or clustering the ASL alphabet with this dataset: ![](https://www.kaggle.com/grassknoted/asl-alphabet)
+* Try classifying or clustering fruit with this dataset: ![](https://www.kaggle.com/moltean/fruits)
+
 
 # Bibliography
 
