@@ -283,11 +283,11 @@ This will take every distance matrix in the folder `distance_matrices`, compute 
 
 # Topological feature vectors - persistent homology and machine learning
 
-There are by now a wide variety of ways to incorporate persistent homology information into feature vectors for a machine learning task (Adams et al 2017, Bubenik 2015, Carriere & Bauer 2018, Chazal & Divol 2018, Chevyrev et al 2018, Di Fabio & Ferri 2015, Hofer et al 2017, Kalisnik 2018, Reininghaus et al 2015, Skraba 2018). We tersely describe a few of these approaches.
+There are by now a wide variety of ways to incorporate persistent homology information into feature vectors for a machine learning task (Adcock et al 2016, Adams et al 2017, Bendich et al 2016, Bubenik 2015, Bubenik & Dlotko 2016, Carriere et al 2015, Carriere & Bauer 2018, Chazal & Divol 2018, Chen et al 2015, Chevyrev et al 2018, Chung et al 2009, Di Fabio & Ferri 2015, Hofer et al 2017, Kalisnik 2018, Reininghaus et al 2015, Skraba 2018, Topaz et al 2015, Zeppelzauer et al 2016). We tersely describe a few of these approaches.
 
 ## Persistence landscpaes
 
-One example is persistence landscapes (Bubenik 2015). 
+One example is persistence landscapes (Bubenik 2015). Some code is available (as described at Bubenik & Dlotko 2017) at https://www.math.upenn.edu/~dlotko/persistenceLandscape.html.
 
 ## Persistence images
 
@@ -333,15 +333,25 @@ Using SciPy, we can apply scipy.ndimage.imread (https://docs.scipy.org/doc/scipy
 
 # Bibliography
 
-H. Adams, S. Chepushtanova, T. Emerson, E. Hanson, M. Kirby, F. Motta, R. Neville, C. Peterson, P. Shipman, L. Ziegelmeier. Persistence images: A stable vector representation of persistent homology. _Journal of Machine Learning Research_, 18:1-35, 2017.
+A. Adcock, E. Carlsson, and G. Carlsson. The ring of algebraic functions on persistence bar codes. _Homology, Homotopy and Applications_, 18:381-402, 2016
+
+H. Adams, S. Chepushtanova, T. Emerson, E. Hanson, M. Kirby, F. Motta, R. Neville, C. Peterson, P. Shipman, and L. Ziegelmeier. Persistence images: A stable vector representation of persistent homology. _Journal of Machine Learning Research_, 18:1-35, 2017.
+
+P. Bendich, J.S. Marron, E. Miller, A. Pieloch, and S. Skwerer, Persistent homology analysis of brain artery trees. _Ann. Appl. Stat._, 10:198-218, 2016.
 
 M. A. Armstrong. _Basic Topology_. Springer, New York, Berlin, 1983.
 
 P. Bubenik. Statistical topological data analysis using persistence landscapes. _Journal of Machine Learning Research_, 16:77-10, 2015.
 
+P. Bubenik and P. Dlotko, A persistence lanscapes toolbox for topological statistics. _Journal of Symbolic Computation_, 78:91-114, 2017.
+
 G. Carlson, T. Ishkhanov, V. de Silva, and A. Zomorodian. On the local behavior of spaces of natural images. _Int. J. Computer Vision_, 76:1-12, 2008.
 
 M. Carriere, U. Bauer. On the metric distortion of embedding persistence diagrams into reproducing kernel Hilbert spaces. arXiv:1806.06924, 2018
+
+M. Carriere, S. Oudot, and M. Ovsjanikov. Stable topological signatures for points on 3d shapes. In _Computer Graphics Forum_, 34:1-2, 2015.
+
+Y.-C. Chen, D. Wong, A. Rinaldo, and L. Wasserman. Statistical analysis of persistence intensity functions. arXiv:1510.02502, 2015.
 
 L. Crawford, A. Monod, A. X. Chen, S. Mukherjee, and R. Rabadan. Functional data analysis using a topological summary statistic: The smooth Euler characteristic transform. arXiv: https://arxiv.org/abs/1611.06818, 2017.
 
@@ -351,6 +361,8 @@ pages 1-22, 2013.
 F. Chazal and V. Divol. The density of expected persistence diagrams and its kernel based estimation. arXiv:1802.10457, 2018.
 
 I. Chevyrev, V. Nanda, H. Oberhauser. Persistence paths and signature features in topological data analysis. arXiv:1806.00381, 2018.
+
+M.K. Chung, P. Bubenik, and P.T. Kim. Persistence diagrams of cortical surface data. In _Information Processing in Medical Imaging_, 386-297, Springer, 2009.
 
 B. Di Fabio and M. Ferri. Comparing persistence diagrams through complex vectors. In _International Conference on Image Analysis and Processing_, LNCS 9279, pages 294-305, 2015.
 
@@ -371,6 +383,10 @@ S. Martin, A. Thompson, E. A. Coutsias, and J. P. Watson. Topology of cyclo-octa
 J. Reininghaus, S. Huber, U. Bauer, and R. Kwitt. A stable multi-scale kernel for topological machine learning. In _Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition_, pages 4741-4748, 2015.
 
 P. Skraba. Persistent homology and machine learning. _Informatica_, 24(2), 2018.
+
+C. Topaz, L. Ziegelmeier, and T. Halverson. Topological data analysis of biological aggregation models. PloS One, 10(5):e0126383, 2015.
+
+M. Zeppelzauer, B. Zielinski, M. Juda, and M. Seidl. Topological descriptors for 3d surface analysis. In _Computational Topology in Image Context: 6th International Workshop Proceedings_, pages 77-87, 2016.
 
 A. Zomorodian. _Advances in Applied and Computational Topology_. American Mathematical Society, 2012.
 
