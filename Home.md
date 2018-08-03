@@ -82,6 +82,35 @@ clf = svm.SVC(kernel=my_kernel)
 ```
 Come up with your own custom kernel and apply it to a data set of your choice. How does your kernel compare to the other built-in kernels applied to this data?
 
+### Clustering algorithms (unsupervised learning)
+
+1. Read through cluster compare.py and understand what is is doing.
+
+2. Run the code by typing ‘python cluster compare.py’ into your terminal window. What do you observe? Comment on how each algorithm works on the different data sets. Why do some algorithms work better on some data sets than others? Also note the computation time of each algorithm is specified in the bottom right corner of each plot.
+
+3. Increase the noise in the construction of the moon and circle data sets and re-run the code. What do you notice?
+
+4. Change the number of clusters (or K for K-means) to 3. Re-run the code. What happens?
+
+5. While K-means is efficient, Mini-Batch K-Means clustering is an even faster implementation of k-means. Modify cluster_compare.py to also appy Mini-Batch K-Means to the data-sets. The syntax for initiating this algorithm is:
+
+```
+cluster.MiniBatchKMeans(n_clusters=2)
+```
+
+How do the computation times of k-means and Mini-batch k-means compare? What if you increase the size of the data set from 1500 to 5000? How do the kmeans algorithms compare to spectral clustering and average linkage clustering in terms of computation time?
+
+6. As above, apply clustering algorithms of your choice to the first two features of Python’s iris data set. Comment on the results.
+
+7. As we can see, having to know the number of clusters in your dataset is restrictive. DBSCAN is a clustering algorithm that does not require you to specify the number of clusters in your data–it finds them for you! All you have to specify is the maximum distance (epsilon) between two samples in order for them to be in the same cluster. Try applying DBSCAN to the three datasets in this code for varying values of epsilon using
+
+```
+cluster.DBSCAN(eps=epsilon)
+```
+
+Can you find an epsilon that identifies the correct number of clusters across all data sets?
+
+
 # Topological feature vectors - Euler curves
 
 This section contains python code to use the SECT (Smooth Euler Characteristic Transform) to compare images. For some theoretical results on the SECT, please see the paper _Functional data analysis using a topological summary statistic: The smooth Euler characteristic transform_ at (https://arxiv.org/pdf/1611.06818.pdf) by Crawford, Monod, Chen, Mukherjee, and Rabadan.
