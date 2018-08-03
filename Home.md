@@ -303,7 +303,7 @@ This should open a window in an internet browser. In this browser window, change
 
 Change directory to the folder `Top-ML/topological-feature-vectors/data-6-shape-classes`. This subfolder contains persistence diagram data for 6 shape classes: (1) A unit cube (2) A circle of diameter one (3) A sphere of diameter one (4) Three clusters with centers randomly chosen in the unit cube (5) Three clusters within three clusters (6) A torus with a major diameter of one and a minor diameter of one half. These shape classes are described in Section 6.1 of the paper "Persistence Images: A Stable Vector Representation of Persistent Homology"
 
-We produce 25 point clouds of 500 randomly sampled points from each shape class. We then add a level of Gaussian noise to each point, at a noise level neta=0.1 or neta=0.05. We then have already computed the persistent homology intervals in homological dimension i=0 and i=1.
+We produced 25 point clouds of 500 randomly sampled points from each shape class. We then add a level of Gaussian noise to each point, at a noise level neta=0.1 or neta=0.05. We then have already computed the persistent homology intervals in homological dimension i=0 and i=1.
 
 For example, the file ToyData_PD_n05_23_6_0.txt corresponds to noise level neta=0.05, the 23rd point cloud randomly sampled from shape class (6), with persistent homology computed in dimension 0. Each row of this file has two entries: the birth and death time of a 0-dimensional persistent homology interval.
 
@@ -314,6 +314,8 @@ Your task is to use machine learning to distinguish these six classes from each 
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/table1.png)
 
 In the above table, PD means the persistence diagram equipped with either the _L<sup>1</sup>_ (1-Wasserstein), _L<sup>2</sup>_ (2-Wasserstein), or sup (bottleneck) metrics. PL means the persistence landscape, equipped with either the _L<sup>1</sup>_, _L<sup>2</sup>_, or sup metric. PI means the persistence image, equipped with either the _L<sup>1</sup>_, _L<sup>2</sup>_, or sup metric. But you should develop your own techniques for turning barcodes into feature vectors, and see how they compare!
+
+(Some Matlab code for creating points from these shape classes is available at https://github.com/CSU-TDA/PersistenceImages/tree/master/matlab_code/sixShapeClasses.)
 
 ## Other datasets to explore
 
