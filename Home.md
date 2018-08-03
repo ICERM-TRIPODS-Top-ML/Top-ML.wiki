@@ -173,9 +173,9 @@ Complete!
 Generating labels...
 Run: 100% |||||||||||||||||||||||||||||||||||||||||||||||||| Time: 0:00:00   3.32 kB/s
 Complete!
-Accuracy on the test set: 0.76%
+Accuracy on the test set: 68.0%
 ```
-This code computes the Euler characteristic curves for 12 directions, 10 training images and 5 testing images per letter. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the character in the test set with (around) 76% accuracy. This is fairly good on a classification task with 36 classes (36 different characters), as random guessing would give under 3% accuracy. It is possible to improve our accuracy to over 80% accuracy by increasing the training time.
+This code computes the Euler characteristic curves for 12 directions, 10 training images and 5 testing images per letter. It then predicts a label on the test data using K-nearest-neighbor, where distances are computed between Euler characteristic curves. This model identifies the character in the test set with (around) 68% accuracy. This is fairly good on a classification task with 36 classes (36 different characters), as random guessing would give under 3% accuracy. It is possible to improve our accuracy to over 80% accuracy by increasing the training time.
 
 
 
