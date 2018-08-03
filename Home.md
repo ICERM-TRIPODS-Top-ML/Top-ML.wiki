@@ -226,7 +226,11 @@ This will take every distance matrix in the folder `distance_matrices`, compute 
 
 We now give further examples of using topology (and in particular persistent homology) in order to produce feature vectors for a machine learning task.
 
-One example is persistence landscapes (Bubenik 2015). A second example is persistence images (Adams et al 2017), with Python code available at https://gitlab.com/csu-tda/PersistenceImages or https://github.com/scikit-tda/persim, and with Matlab code available at https://github.com/CSU-TDA/PersistenceImages.
+One example is persistence landscapes (Bubenik 2015). A second example is persistence images (Adams et al 2017), with Python code available at https://github.com/scikit-tda/persim (Persims by Nathaniel Saul) or https://gitlab.com/csu-tda/PersistenceImages (by Francis Motta), and with Matlab code available at https://github.com/CSU-TDA/PersistenceImages.
+
+We'll attempt to describe how to compute persistence images using the Jupyter notebooks accompanying Nathaniel Saul's Persim code (https://github.com/scikit-tda/persim). First, download the Persim code. Second, install Jupyter (http://jupyter.org/install.html), perhaps using Anaconda as described in that link. Open a new terminal (this is often required after new installations) and in that terminal, try the command
+```jupyter notebook```
+This should open a window in an internet browser. In this browser window, change directories to `persim/notebooks`, and then open the Jupyter notebook Persistence Images.ipynb. You should be able to run this code in the browser!
 
 
 
