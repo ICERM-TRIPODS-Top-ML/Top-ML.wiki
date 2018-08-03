@@ -181,7 +181,7 @@ This code computes the Euler characteristic curves for 12 directions, 10 trainin
 
 # Persistent homology
 
-We will be using Ripser in this tutorial.
+We will be using Ripser in this tutorial. Some slides about how Ripser works are available at http://ulrich-bauer.org/ripser-talk.pdf.
 
 ## Ripser in your browser
 
