@@ -55,13 +55,16 @@ The first column is the input data, the second column is the output from a K mea
 ### Classification algorithms (supervised learning)
 
 1. Read through classifier compare.py and understand what is is doing.
+
 2. Run the code by typing ‘python classifier compare.py’ into your terminal window. What do you observe? Comment on how each algorithm works on the different data sets. Why do some algorithms work better on some data sets than others? Also note the accuracy of each algorithm is specified in the bottom right corner of each plot.
+
 3. Modify the code to test the following:
 * K-nearest neighbor with K = 2
 * K-nearest neighbor with K = 20
 * Support vector machine with a sigmoid kernel function
 * Support vector machine with a 3rd degree polynomial
 Comment on the results.
+
 4. Python has an interesting dataset containing information about 3 different types of irises’ (Setosa, Versi- colour, and Virginica) petal and sepal length. The code for importing this data and extracting the first two features is:
 ```
 iris = datasets.load_iris()
@@ -69,6 +72,7 @@ X = iris.data[:, :2]
 y = iris.target
 ```
 Apply a support vector machine and k-means classifier to this new data set. Vary the kernels and parameters to find the best classifier for this data set.
+
 5. Sklearn also gives us the option to use custom-made kernels. We can do this using the following code as an example:
 ```
 def my_kernel(X, Y):
