@@ -252,6 +252,8 @@ By contrast, the file ToyData_PD_n1_21_3_1.txt corresponds to noise level neta=1
 
 Your task is to use machine learning to distinguish these six classes from each other. In a K-medoids clustering test, some accuracies and computation times are displayed for bottleneck distances, Wasserstein distances, persistence landscapes, and persistence images in Table 1 of "Persistence Images: A Stable Vector Representation of Persistent Homology". Do you have ideas for beating these accuracies or computation times?
 
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/table1.png)
+
 
 # Bibliography
 
