@@ -183,7 +183,7 @@ This code computes the Euler characteristic curves for 12 directions, 10 trainin
 
 We will be using Ripser in this tutorial. Some slides about how Ripser works are available at http://ulrich-bauer.org/ripser-talk.pdf.
 
-## Ripser in your browser
+## Ripser in your browser - synthetic examples
 
 The easiest way to run Ripser is in a live demo in your browser, for which no instalation (and in particular, no Python) is required. Try it out! The webpage is http://live.ripser.org/.
 
@@ -234,6 +234,62 @@ We can compute the persistent homology barcodes in Ripser. So that the computati
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/sphere_points_output1.png)
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/sphere_points_output2.png)
 Note that the long barcodes (roughly between scale parameter 0.55 and 1.2) recover the homology of the 2-sphere, with a single connected component, with no 1-dimensional holes, and with a single 2-dimensional hole.
+
+## Ripser in your browser - cyclooctane data
+
+This is an example with a real dataset of cyclooctane molecule conformations
+
+The corresponding Matlab script is `cyclo_octane_example.m`, and it relies on the file `pointsCycloOctane.mat`.
+
+![](https://github.com/appliedtopology/javaplex/raw/master/reports/javaplex_tutorial/Cyclooctane-boat-chair-3D-balls.png)
+The cyclo-octane molecule consists of a ring of 8 carbon atoms (black), each bonded to a pair of hydrogen atoms (white).
+
+The cyclo-octane molecule C<sub>8</sub>H<sub>16</sub> consists of a ring of 8 carbons atoms, each bonded to a pair of hydrogen atoms. A conformation of this molecule is a chemically and physically possible realization in 3D space, modulo translations and rotations. The locations of the carbon atoms in a conformation determine the locations of the hydrogen atoms via energy minimization, and hence each molecule conformation can be mapped to a point in _R<sup>24</sup>=R<sup>8x3</sup>_, as there are eight carbon atoms in the molecule and each carbon location is represented by three coordinates _x,y,z_. This map realizes the conformation space of cyclo-octane as a subset of _R<sup>24</sup>_. It turns out that the conformation space is a two-dimensional stratefied space, i.e. a two-dimensional manifold with singularities. Furthermore, Brown et al. (2008), Martin et al. (2010), and Martin and Watson (2011) show that the conformation space of cyclo-octane is the union of a sphere with a Klein bottle, glued together along two circles of singularities (see Figures 7 and 8 in Martin and Watson (2011)). Indeed, the algorithm they develop allows them to triangulate this conformation space from a finite sample.
+
+Zomorodian (2012) uses the cyclo-octane dataset as an example to show that we can efficiently recover the homology groups of the conformation space using persistent homology. In this section we essentially follow Zomorodian's example. We begin with a sample of 6,040 points on the conformation space (this data is publicly available at Shawn Martin's webpage http://www.sandia.gov/~smartin/software.html) and compute the resulting persistent homology. We obtain the Betti numbers _Betti<sub>0</sub> = Betti<sub>1</sub> = 1_ and _Betti<sub>2</sub> = 2_, which match the homology groups of the union of a sphere with a Klein bottle, glued together along two circles of singularities.
+
+Make sure you are in the directory `tutorial_examples` (you may need to enter the command `cd tutorial_examples`), and then load the file `pointsCycloOctane.mat`. The matrix `pointsCycloOctane` appears in your Matlab workspace.
+
+```matlab
+>> load pointsCycloOctane.mat
+>> size(pointsCycloOctane)
+ans = 6040    24                         # 6040 points in dimension 24
+```
+
+Matrix `pointsCycloOctane` is a sample of 6,040 points from the cyclo-octane conformation space: each of its rows is a vector in _R<sup>24</sup>_.
+
+We pick 100 sequential maxmin landmark points, and we build the lazy witness stream with parameter _v = 1_. 
+
+```matlab
+>> max_dimension = 3;
+>> num_landmark_points = 100;
+>> max_filtration_value = 0.5;
+>> nu = 1;
+>> num_divisions = 1000;
+
+>> landmark_selector = api.Plex4.createMaxMinSelector(pointsCycloOctane, num_landmark_points);
+>> R = landmark_selector.getMaxDistanceFromPointsToLandmarks() 
+R = 0.8046
+>> stream = streams.impl.LazyWitnessStream(landmark_selector.getUnderlyingMetricSpace(), landmark_selector, max_dimension, max_filtration_value, nu, num_divisions);
+>> stream.finalizeStream()
+>> num_simplices = stream.getSize()
+num_simplices = 8025                         
+
+>> persistence = api.Plex4.getModularSimplicialAlgorithm(max_dimension, 2);
+>> intervals = persistence.computeIntervals(stream);
+
+>> options.filename = 'lazyCycloOctane';
+>> options.max_filtration_value = max_filtration_value;
+>> options.max_dimension = max_dimension - 1;
+>> plot_barcodes(intervals, options);
+```
+
+The file `lazyCycloOctane.png` is saved to your current directory.
+
+![](https://github.com/appliedtopology/javaplex/raw/master/reports/javaplex_tutorial/lazyCycloOctane.png)
+Betti intervals for the lazy witness complex built on 6,040 points form the conformation space of the cyclo-octane molecule
+
+The plots above show that for a long range, the Betti numbers _Betti<sub>0</sub> = Betti<sub>1</sub> = 1_ and _Betti<sub>2</sub> = 2_ are obtained, which matches the homology of the union of a sphere with a Klein bottle, glued together along two circles of singularities.
 
 ### Exercises
 
