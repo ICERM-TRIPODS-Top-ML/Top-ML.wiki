@@ -265,12 +265,14 @@ The following example computes the persistent homology barcodes of 1,000 points 
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/optical_k300_points_output1.png)
 The long barcodes (roughly between scale parameter 0.5 and 1.25), with one connected component and one 1-dimensional hole, have the homology of a circle. This is good evidence that the core subset _X(300,30)_ is well-approximated by a circle. 
 
-We plot the projection of these points onto the first two linear gradient DCT basis vectors.
+We plot the projection of these points onto the first two linear gradient Discrete Cosine Transform basis vectors.
 
 ![](https://github.com/appliedtopology/javaplex/raw/master/reports/javaplex_tutorial/nk300c30.png)
+
 Projection of _X(300,30)_
 
-![](https://github.com/appliedtopology/javaplex/raw/master/reports/javaplex_tutorial/primaryCircle.png)
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/primaryCircle.png)
+
 Optical primary circle
 
 The projection of _X(300,30)_ above shows a circle. It is called the optical primary circle and is parameterized as shown above.
@@ -432,6 +434,8 @@ C. Hofer, R. Kwit, M. Niethammer, and A. Uhl. Deep learning with topological sig
 
 S. Kalisnik. Tropical coordinates on the space of persistence barcodes. In _Foundations of Computational Mathematics_, pages 1-29, 2018.
 
+A. B. Lee, K. S. Pedersen, and D. Mumford. The nonlinear statistics of high-contrast patches in natural images. _Int. J. Comput. Vision_, 54:83-103, 2003.
+
 S. Martin and J. P. Watson. Non-manifold surface reconstruction from high-dimensional point cloud data. _Computational Geometry_, 44:427-441, 2011.
 
 S. Martin, A. Thompson, E. A. Coutsias, and J. P. Watson. Topology of cyclo-octane energy landscape. _Journal of Chemical Physics_, 132: 234115, 2010.
@@ -443,6 +447,8 @@ P. Skraba. Persistent homology and machine learning. _Informatica_, 24(2), 2018.
 C. Topaz, L. Ziegelmeier, and T. Halverson. Topological data analysis of biological aggregation models. PloS One, 10(5):e0126383, 2015.
 
 M. Zeppelzauer, B. Zielinski, M. Juda, and M. Seidl. Topological descriptors for 3d surface analysis. In _Computational Topology in Image Context: 6th International Workshop Proceedings_, pages 77-87, 2016.
+
+J. H. van Hateren and A. van der Schaaf. Independent component filters of natural images compared with simple cells in primary visual cortex. _Proc. R. Soc. Lond. B_, 265:359-366, 1998.
 
 A. Zomorodian. _Advances in Applied and Computational Topology_. American Mathematical Society, 2012.
 
