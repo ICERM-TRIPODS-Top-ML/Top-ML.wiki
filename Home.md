@@ -267,7 +267,7 @@ The long barcodes (roughly between scale parameter 0.5 and 1.25), with one conne
 
 We plot the projection of these points onto the first two linear gradient Discrete Cosine Transform basis vectors.
 
-![](https://github.com/appliedtopology/javaplex/raw/master/reports/javaplex_tutorial/nk300c30.png)
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/optical_k300_projected.png)
 
 Projection of _X(300,30)_
 
