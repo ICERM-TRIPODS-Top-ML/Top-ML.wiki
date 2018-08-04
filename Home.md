@@ -210,7 +210,7 @@ Note that the 5 connected components merge into one, with merging events happeni
 
 ### House example - point cloud
 
-Instead of loading a distance matrix, it is also possible to to load in a set of points in Euclidean space, listed by their Euclidean coordinates. See for example the file house_points.txt in the folder `Top-ML/persistent-homology/point_clouds`. It is the 5x2 matrix corresponding to the same collection of 5 points in the plane. To input a point cloud in Ripser live, simply select the option `point cloud` instead of `distance matrix`. You will get the same output as above!
+Instead of loading a distance matrix, it is also possible to to load in a set of points in Euclidean space, listed by their Euclidean coordinates. See for example the file `house_points.txt` in the folder `Top-ML/persistent-homology/point_clouds`. It is the 5x2 matrix corresponding to the same collection of 5 points in the plane. To input a point cloud in Ripser live, simply select the option `point cloud` instead of `distance matrix`. You will get the same output as above!
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_points_input.png)
 
 ### Torus example
@@ -237,59 +237,20 @@ Note that the long barcodes (roughly between scale parameter 0.55 and 1.2) recov
 
 ## Ripser in your browser - cyclooctane data
 
-This is an example with a real dataset of cyclooctane molecule conformations
+This is an example with a real dataset of cyclooctane molecule conformations.
 
-The corresponding Matlab script is `cyclo_octane_example.m`, and it relies on the file `pointsCycloOctane.mat`.
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/Cyclooctane-boat-chair-3D-balls.png)
+The  cyclooctane molecule consists of a ring of 8 carbon atoms (black), each bonded to a pair of hydrogen atoms (white).
 
-![](https://github.com/appliedtopology/javaplex/raw/master/reports/javaplex_tutorial/Cyclooctane-boat-chair-3D-balls.png)
-The cyclo-octane molecule consists of a ring of 8 carbon atoms (black), each bonded to a pair of hydrogen atoms (white).
+The  cyclooctane molecule C<sub>8</sub>H<sub>16</sub> consists of a ring of 8 carbons atoms, each bonded to a pair of hydrogen atoms. A conformation of this molecule is a chemically and physically possible realization in 3D space, modulo translations and rotations. The locations of the carbon atoms in a conformation determine the locations of the hydrogen atoms via energy minimization, and hence each molecule conformation can be mapped to a point in _R<sup>24</sup>=R<sup>8x3</sup>_, as there are eight carbon atoms in the molecule and each carbon location is represented by three coordinates _x,y,z_. This map realizes the conformation space of  cyclooctane as a subset of _R<sup>24</sup>_. It turns out that the conformation space is a two-dimensional stratefied space, i.e. a two-dimensional manifold with singularities. Furthermore, Brown et al. (2008), Martin et al. (2010), and Martin and Watson (2011) show that the conformation space of  cyclooctane is the union of a sphere with a Klein bottle, glued together along two circles of singularities (see Figures 7 and 8 in Martin and Watson (2011)). Indeed, the algorithm they develop allows them to triangulate this conformation space from a finite sample.
 
-The cyclo-octane molecule C<sub>8</sub>H<sub>16</sub> consists of a ring of 8 carbons atoms, each bonded to a pair of hydrogen atoms. A conformation of this molecule is a chemically and physically possible realization in 3D space, modulo translations and rotations. The locations of the carbon atoms in a conformation determine the locations of the hydrogen atoms via energy minimization, and hence each molecule conformation can be mapped to a point in _R<sup>24</sup>=R<sup>8x3</sup>_, as there are eight carbon atoms in the molecule and each carbon location is represented by three coordinates _x,y,z_. This map realizes the conformation space of cyclo-octane as a subset of _R<sup>24</sup>_. It turns out that the conformation space is a two-dimensional stratefied space, i.e. a two-dimensional manifold with singularities. Furthermore, Brown et al. (2008), Martin et al. (2010), and Martin and Watson (2011) show that the conformation space of cyclo-octane is the union of a sphere with a Klein bottle, glued together along two circles of singularities (see Figures 7 and 8 in Martin and Watson (2011)). Indeed, the algorithm they develop allows them to triangulate this conformation space from a finite sample.
+Zomorodian (2012) uses the cyclooctane dataset as an example to show that we can efficiently recover the homology groups of the conformation space using persistent homology. In this section we essentially follow Zomorodian's example. We begin with a sample of 1,000 points on the conformation space (this data is publicly available at Shawn Martin's webpage http://www.sandia.gov/~smartin/software.html) and compute the resulting persistent homology. We obtain the Betti numbers _Betti<sub>0</sub> = Betti<sub>1</sub> = 1_ and _Betti<sub>2</sub> = 2_, which match the homology groups of the union of a sphere with a Klein bottle, glued together along two circles of singularities.
 
-Zomorodian (2012) uses the cyclo-octane dataset as an example to show that we can efficiently recover the homology groups of the conformation space using persistent homology. In this section we essentially follow Zomorodian's example. We begin with a sample of 6,040 points on the conformation space (this data is publicly available at Shawn Martin's webpage http://www.sandia.gov/~smartin/software.html) and compute the resulting persistent homology. We obtain the Betti numbers _Betti<sub>0</sub> = Betti<sub>1</sub> = 1_ and _Betti<sub>2</sub> = 2_, which match the homology groups of the union of a sphere with a Klein bottle, glued together along two circles of singularities.
-
-Make sure you are in the directory `tutorial_examples` (you may need to enter the command `cd tutorial_examples`), and then load the file `pointsCycloOctane.mat`. The matrix `pointsCycloOctane` appears in your Matlab workspace.
-
-```matlab
->> load pointsCycloOctane.mat
->> size(pointsCycloOctane)
-ans = 6040    24                         # 6040 points in dimension 24
-```
-
-Matrix `pointsCycloOctane` is a sample of 6,040 points from the cyclo-octane conformation space: each of its rows is a vector in _R<sup>24</sup>_.
-
-We pick 100 sequential maxmin landmark points, and we build the lazy witness stream with parameter _v = 1_. 
-
-```matlab
->> max_dimension = 3;
->> num_landmark_points = 100;
->> max_filtration_value = 0.5;
->> nu = 1;
->> num_divisions = 1000;
-
->> landmark_selector = api.Plex4.createMaxMinSelector(pointsCycloOctane, num_landmark_points);
->> R = landmark_selector.getMaxDistanceFromPointsToLandmarks() 
-R = 0.8046
->> stream = streams.impl.LazyWitnessStream(landmark_selector.getUnderlyingMetricSpace(), landmark_selector, max_dimension, max_filtration_value, nu, num_divisions);
->> stream.finalizeStream()
->> num_simplices = stream.getSize()
-num_simplices = 8025                         
-
->> persistence = api.Plex4.getModularSimplicialAlgorithm(max_dimension, 2);
->> intervals = persistence.computeIntervals(stream);
-
->> options.filename = 'lazyCycloOctane';
->> options.max_filtration_value = max_filtration_value;
->> options.max_dimension = max_dimension - 1;
->> plot_barcodes(intervals, options);
-```
-
-The file `lazyCycloOctane.png` is saved to your current directory.
-
-![](https://github.com/appliedtopology/javaplex/raw/master/reports/javaplex_tutorial/lazyCycloOctane.png)
-Betti intervals for the lazy witness complex built on 6,040 points form the conformation space of the cyclo-octane molecule
-
-The plots above show that for a long range, the Betti numbers _Betti<sub>0</sub> = Betti<sub>1</sub> = 1_ and _Betti<sub>2</sub> = 2_ are obtained, which matches the homology of the union of a sphere with a Klein bottle, glued together along two circles of singularities.
+The following example computes the persistent homology barcodes of a 1,000 points from the configuration space of cyclooctane molecules in _R<sup>24</sup>. This dataset is in the file `Top-ML/persistent-homology/point_clouds/cyclooctane_points.txt`. Only a subset of the intervals are shown below.
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/cyclooctane_points_output0.png)
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/cyclooctane_points_output1.png)
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/cyclooctane_points_output2.png)
+The long barcodes (roughly between scale parameter 0.65 and 1.25), with one connected component, one 1-dimensional hole, and two 2-dimensional holes, match the homology of the union of a sphere with a Klein bottle, glued together along two circles of singularities.
 
 ### Exercises
 
