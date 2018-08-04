@@ -224,7 +224,9 @@ Note that the long barcodes (roughly between scale parameter 0.7 and 1.5) recove
 ### Sphere example, with a python script to create the points
 
 Change directory to `Top-ML/persistent-homology`. Enter the following command into the terminal.
-```python sphere_points.py```
+```
+python sphere_points.py
+```
 This is a Python script that samples 500 points from the unit sphere _S<sup>2</sup>_ in _R<sup>3</sup>_, and then saves the point cloud to the text file `sphere_points.txt` in the folder `point_clouds`.
 
 (If you don't have Python running yet, the file `sphere_points.txt` should already be present in your folder `point_clouds`, and so you can just start from this step and feed those points into Ripser.)
