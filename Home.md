@@ -248,11 +248,32 @@ The  cyclooctane molecule C<sub>8</sub>H<sub>16</sub> consists of a ring of 8 ca
 
 Zomorodian (2012) uses the cyclooctane dataset as an example to show that we can efficiently recover the homology groups of the conformation space using persistent homology. In this section we essentially follow Zomorodian's example. We begin with a sample of 1,000 points on the conformation space (this data is publicly available at Shawn Martin's webpage http://www.sandia.gov/~smartin/software.html) and compute the resulting persistent homology. We obtain the Betti numbers _Betti<sub>0</sub> = Betti<sub>1</sub> = 1_ and _Betti<sub>2</sub> = 2_, which match the homology groups of the union of a sphere with a Klein bottle, glued together along two circles of singularities.
 
-The following example computes the persistent homology barcodes of a 1,000 points from the configuration space of cyclooctane molecules in _R<sup>24</sup>. This dataset is in the file `Top-ML/persistent-homology/point_clouds/cyclooctane_points.txt`. So that the computation finishes, we have asked Ripser to compute only up to scale parameter 1.3 (one can compute larger examples after downloading Ripser to one's machine, as in a later section). Only a subset of the intervals are shown below.
+The following example computes the persistent homology barcodes of 1,000 points from the configuration space of cyclooctane molecules in _R<sup>24</sup>. This dataset is in the file `Top-ML/persistent-homology/point_clouds/cyclooctane_points.txt`. So that the computation finishes, we have asked Ripser to compute only up to scale parameter 1.3 (one can compute larger examples after downloading Ripser to one's machine, as in a later section). Only a subset of the intervals are shown below.
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/cyclooctane_points_output0.png)
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/cyclooctane_points_output1.png)
 ![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/cyclooctane_points_output2.png)
 The long barcodes (roughly between scale parameter 0.65 and 1.25), with one connected component, one 1-dimensional hole, and two 2-dimensional holes, match the homology of the union of a sphere with a Klein bottle, glued together along two circles of singularities.
+
+## Ripser in your browser - optical image patch data
+
+This is an example with a real dataset of optical image patch data.
+
+The optical image database collected by van Hateren and van der Schaaf (1998) contains black and white digital photographs from a variety of indoor and outdoor scenes. Lee et al. (2003) study _3 x 3_ patches from these images, and Carlsson et al. (2008) continue the analysis of image patches using persistent homology. Carlsson et al. (2008) begin with a large collection of high-contrast, normalized _3 x 3_ pixel patches, each thought of as a point in _R<sup>9</sup>_. They change to the Discrete Cosine Transform (DCT) basis, which maps the patches to the unit sphere _S<sup>7</sup>_ in _R<sup>8</sup>_. They select from this space the 30% densest vectors, where density is based on the distance from a point to its 300th nearest neighbor. In Carlsson et al. (2008), this dense core subset is denoted _X(300,30)_. In the next example we verify the result from Carlsson et al. (2008): _X(300,30)_ has the topology of a circle.
+
+The following example computes the persistent homology barcodes of 1,000 points from _X(300,30)_. This dataset is in the file `Top-ML/persistent-homology/point_clouds/optical_k300_points.txt`. So that the computation finishes, we have asked Ripser to compute only up to scale parameter 1.3 (one can compute larger examples after downloading Ripser to one's machine, as in a later section). Only a subset of the intervals are shown below.
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/optical_k300_points_output0.png)
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/optical_k300_points_output1.png)
+The long barcodes (roughly between scale parameter 0.5 and 1.25), with one connected component and one 1-dimensional hole, have the homology of a circle. This is good evidence that the core subset _X(300,30)_ is well-approximated by a circle. 
+
+We plot the projection of these points onto the first two linear gradient DCT basis vectors.
+
+![](https://github.com/appliedtopology/javaplex/raw/master/reports/javaplex_tutorial/nk300c30.png)
+Projection of _X(300,30)_
+
+![](https://github.com/appliedtopology/javaplex/raw/master/reports/javaplex_tutorial/primaryCircle.png)
+Optical primary circle
+
+The projection of _X(300,30)_ above shows a circle. It is called the optical primary circle and is parameterized as shown above.
 
 ### Exercises
 
