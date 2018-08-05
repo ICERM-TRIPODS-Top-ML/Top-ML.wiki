@@ -290,7 +290,7 @@ For convenience, copy the Unix executable file `ripser` into the folder `Top-ML/
 
 House example on the distance matrix:
 ```
-./ripser --format distances distance_matrices/house_distances.txt
+./ripser --format distance distance_matrices/house_distances.txt
 ```
 House example on the point cloud:
 ```
