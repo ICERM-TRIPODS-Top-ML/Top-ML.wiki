@@ -312,6 +312,10 @@ Optical image patch example:
 ```
 ./ripser --format point-cloud --dim 1 --threshold 1.3 point_clouds/optical_k300_points.txt
 ```
+Instead of just printing the Ripser output to your screen, you can also save it to a text file. The below example also saves the Ripser output to the text file 
+```
+./ripser --format point-cloud point_clouds/house_points.txt | tee -a house_points_ripser_printed.txt
+```
 
 ## Ripser with Python
 
