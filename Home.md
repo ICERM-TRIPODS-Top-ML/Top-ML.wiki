@@ -277,7 +277,64 @@ Optical primary circle
 
 The projection of _X(300,30)_ above shows a circle. It is called the optical primary circle and is parameterized as shown above.
 
-### Exercises
+## Ripser on your machine
+
+A more advanced (but very useful) step is to now download Ripser to your machine and to run it locally. This allows you to perform larger computations. Ripser is written in C++. You may download the code for Ripser at https://github.com/Ripser/ripser, which also contains installation instructions. Minimal installation instructions are listed below
+```
+git clone https://github.com/Ripser/ripser.git
+cd ripser
+make
+./ripser examples/sphere_3_192.lower_distance_matrix
+```
+For convenience, copy the executable file `ripser` into the folder `Top-ML/persistent-homology`. You can use the flag ``--format distances`` to specify you are computing on a distance matrix, or ``--format point-cloud`` to specify you are computing on a point cloud. The flag ``--dim k`` specifies that homology is computed only up to dimension _k_, and the flag ``--threshold t`` specifies that persistent homology is computed only up to scale parameter _t_. For example, we can recreate all of the examples above with the following commands.
+
+House example on the distance matrix:
+```
+./ripser --format distances distance_matrices/house_distances.txt
+```
+House example on the point cloud:
+```
+./ripser --format point-cloud point_clouds/house_points.txt
+```
+Torus example, up to 2-dimensional homology:
+```
+./ripser --format point-cloud --dim 2 point_clouds/torus_points.txt
+```
+Sphere example, up to scale parameter 1.2:
+```
+./ripser --format point-cloud --dim 2 --threshold 1.2 point_clouds/sphere_points.txt
+```
+Cyclooctane example. Try increasing the distance threshold gradually and see if your computer can do better than Ripser in your browser.
+```
+./ripser --format point-cloud --dim 2 --threshold 1.3 point_clouds/cyclooctane_points.txt
+```
+Optical image patch example. Try increasing the distance threshold gradually and see if your computer can do better than Ripser in your browser.
+```
+./ripser --format point-cloud --dim 1 --threshold 1.3 point_clouds/optical_k300_points.txt
+```
+
+## Ripser with Python
+
+Melissa Mcguirl has written very nice code for using Ripser with Python, which is what we will use in this section.
+
+Change directories to the `Top-ML/persistent-homology` folder. Copy the Ripser executable into this folder (or alternatively, make sure that ripser is in your Python path, and then in line 45 of `getBarCodes.py`, change "./ripser
+ to "ripser"). In your terminal, try running the command
+```
+python getBarCodes.py -i distance_matrices/ -o ripser_outputs/
+```
+This will take every distance matrix in the folder `distance_matrices`, compute the persistent homology barcodes for the Vietoris-Rips complex built on top of this metric space, and print the output barcodes to the folder `ripser_outputs`.
+
+The command
+```
+python separateRipser.py -i ripser_outputs/ -o barcodes/
+```
+then separates the ripser output into barcode intervals separated by dimension, and the command
+```
+python plotpd.py -i barcodes/ -o ./
+```
+then plots the corresponding persistence diagrams in your current directory.
+
+## Exercises
 
 _Exercise_:
 Write a Python script that will select _n_ even-spaced points from the unit circle in the plane. Compute the persistent homology of the Vietoris-Rips complex of 4 points, 6, 9, 12, 15 points, and 20 equally spaced points. We suggest including simplices up to dimension 4 to start.
@@ -307,31 +364,6 @@ _Exercise_:
 One way to produce a projective plane is to take the unit sphere _S<sup>2</sup>_ in _R<sup>3</sup>_ and then identify antipodal points. More explicitly, the projective plane is the quotient space _S<sup>2</sup>_ / (_x_ ~ _-x_). The Euclidean metric on _S<sup>2</sup>_ induces a metric on the projective plane.
 
 Write a Python script that selects 1,000 random points from the unit sphere _S<sup>2</sup>_ in _R<sup>3</sup>_ and then computes the 1,000 x 1,000 distance matrix for these points under the induced metric on the projective plane. Use Ripser to compute the persistent homology of this metric space.
-
-## Ripser on your machine
-
-A more advanced (but very useful) step is to now download Ripser to your machine and to run it locally. This allows you to perform larger computations. You may download the code for Ripser at https://github.com/Ripser/ripser. Ripser is written in C++.
-
-## Ripser with Python
-
-Melissa Mcguirl has written very nice code for using Ripser with Python, which is what we will use in this section.
-
-Change directories to the `Top-ML/persistent-homology` folder. Copy the Ripser executable into this folder (or alternatively, make sure that ripser is in your Python path, and then in line 45 of `getBarCodes.py`, change "./ripser
- to "ripser"). In your terminal, try running the command
-```
-python getBarCodes.py -i distance_matrices/ -o ripser_outputs/
-```
-This will take every distance matrix in the folder `distance_matrices`, compute the persistent homology barcodes for the Vietoris-Rips complex built on top of this metric space, and print the output barcodes to the folder `ripser_outputs`.
-
-The command
-```
-python separateRipser.py -i ripser_outputs/ -o barcodes/
-```
-then separates the ripser output into barcode intervals separated by dimension, and the command
-```
-python plotpd.py -i barcodes/ -o ./
-```
-then plots the corresponding persistence diagrams in your current directory.
 
 # Topological feature vectors - persistent homology and machine learning
 
