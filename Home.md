@@ -304,11 +304,11 @@ Sphere example, up to scale parameter 1.2:
 ```
 ./ripser --format point-cloud --dim 2 --threshold 1.2 point_clouds/sphere_points.txt
 ```
-Cyclooctane example. Try increasing the distance threshold gradually and see if your computer can do better than Ripser in your browser.
+Cyclooctane example. Try increasing the distance threshold gradually and see if your computer can do better than Ripser in your browser:
 ```
 ./ripser --format point-cloud --dim 2 --threshold 1.3 point_clouds/cyclooctane_points.txt
 ```
-Optical image patch example. Try increasing the distance threshold gradually and see if your computer can do better than Ripser in your browser.
+Optical image patch example:
 ```
 ./ripser --format point-cloud --dim 1 --threshold 1.3 point_clouds/optical_k300_points.txt
 ```
