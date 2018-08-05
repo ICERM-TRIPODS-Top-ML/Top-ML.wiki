@@ -319,7 +319,7 @@ Instead of just printing the Ripser output to your screen, you can also save it 
 
 ## Ripser with Python
 
-Melissa Mcguirl has written very nice code for using Ripser with Python, which is what we will use in this section.
+Melissa Mcguirl has written very nice code for using Ripser with Python, which is what we will use in this section. In particular, the file `house_points_ripser_printed.txt` that we saved in the section above is not in a format that is terribly easy to work with. Melissa's code reformats Ripser output in a convenient manner!
 
 Change directories to the `Top-ML/persistent-homology` folder. Copy the Ripser executable into this folder (or alternatively, make sure that ripser is in your Python path, and then in line 45 of `getBarCodes.py`, change "./ripser
  to "ripser"). In your terminal, try running the command
