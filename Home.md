@@ -51,7 +51,8 @@ You will get a long list of warnings; please ignore those warnings. The code tak
 The first column is the input data, the second column is the output from a K means clustering, the third column is the output from a spectral clustering algorithm, and the third column is the output from an average linkage clustering algorithm.
 
 
-## Exercises 
+## Exercises on machine learning
+
 ### Classification algorithms (supervised learning)
 
 1. Read through `classifier_compare.py` and understand what is is doing.
@@ -340,7 +341,7 @@ then plots the corresponding persistence diagrams in your current directory.
 
 Melissa's code is only written to work with input metric space data in the form of a distance matrix, but one could edit it to also work with input metric space data in the form of a point cloud, for example.
 
-## Exercises
+## Exercises on persistent homology
 
 _Exercise_:
 Write a Python script that will select _n_ even-spaced points from the unit circle in the plane. Compute the persistent homology of the Vietoris-Rips complex of 4 points, 6, 9, 12, 15 points, and 20 equally spaced points. We suggest including simplices up to dimension 4 to start.
