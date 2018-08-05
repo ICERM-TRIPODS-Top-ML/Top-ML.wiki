@@ -338,6 +338,8 @@ python plotpd.py -i barcodes/ -o ./
 ```
 then plots the corresponding persistence diagrams in your current directory.
 
+Melissa's code is only written to work with input metric space data in the form of a distance matrix, but one could edit it to also work with input metric space data in the form of a point cloud, for example.
+
 ## Exercises
 
 _Exercise_:
