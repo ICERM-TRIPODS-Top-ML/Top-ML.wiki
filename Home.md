@@ -79,7 +79,7 @@ Apply a support vector machine and k-means classifier to this new data set. Vary
 5. Sklearn also gives us the option to use custom-made kernels. We can do this using the following code as an example:
 ```
 def my_kernel(X, Y):
-     K = np.dot(X, Y.T
+     K = np.dot(X, Y.T)
      return K
 clf = svm.SVC(kernel=my_kernel)
 ```
