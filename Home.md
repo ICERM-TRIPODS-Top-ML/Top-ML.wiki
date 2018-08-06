@@ -19,7 +19,7 @@ If you don't yet have Python, we recommend Python 2.7.15 (https://www.python.org
 
 The code in this section is taken and modified from http://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html. For further examples of machine learning with scikit-learn, see http://scikit-learn.org/stable/tutorial/basic/tutorial.html and http://scikit-learn.org/stable/user_guide.html.
 
-## Clasifying
+## Classifying
 
 Classifying is a supervised task in machine learning. Given a collection of labeled data points, how do we build a classifier such that when given a new unlabeled data point, we can predict its label with high accuracy? There are a wide variety of classifying techniques.
 
