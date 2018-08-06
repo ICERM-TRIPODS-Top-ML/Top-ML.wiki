@@ -344,7 +344,10 @@ Melissa's code is only written to work with input metric space data in the form 
 ## Exercises on persistent homology
 
 _Exercise_:
-Write a script (say in Python, or some other language) that selects 500 points uniformly at random (or approximately uniformly at random) from the annulus _{(x,y)|0.9&le;x<sup>2</sup>+y<sup>2</sup>&le;1.1}_ in _R<sup>2</sup>_. Compute its persistent homology barcodes using ripser.
+Write a script (say in Python, or some other language) that selects 500 points uniformly at random (or approximately uniformly at random) from the annulus _{(x,y)|0.9<sup>2</sup>&le;x<sup>2</sup>+y<sup>2</sup>&le;1.1<sup>2</sup>}_ in _R<sup>2</sup>_. Compute its persistent homology barcodes using ripser.
+
+_Exercise_:
+Write a script (say in Python, or some other language) that selects 500 points uniformly at random (or approximately uniformly at random) from the "coconut shel" _{(x,y,z)|0.9<sup>2</sup>&le;x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>&le;1.1<sup>2</sup>}_ in _R<sup>3</sup>_. Compute its persistent homology barcodes using ripser.
 
 _Exercise_:
 Write a Python script (or code in some other language) that will select _n_ even-spaced points from the unit circle in the plane. Compute the persistent homology of the Vietoris-Rips complex of 4 points, 6, 9, 12, 15 points, and 20 equally spaced points.
