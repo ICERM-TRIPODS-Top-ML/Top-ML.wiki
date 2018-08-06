@@ -5,6 +5,8 @@ It was written by Henry Adams, Melissa McGuirl, and Yitzchak Solomon. It relies 
 
 If you code up a cool related example, please let us know and we may add it to this repository!
 
+Here is a link to Isaac's recommended restaurants! https://docs.google.com/document/d/1c1hfA6Wlp5qIpu3G1Q-zyHq1jOLHCTyHsex17_UHKg4/edit?usp=sharing
+
 # Python
 
 The code in this repository is written in Python. 
