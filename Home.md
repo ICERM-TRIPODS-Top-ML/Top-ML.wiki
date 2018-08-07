@@ -13,7 +13,7 @@ The code in this repository is written in Python.
 
 Installing and running new code is annoying, especially if it is in a language (perhaps Python) that is unfamiliar to you. Nevertheless, we believe that it is extremely important for all practitioners of machine learning to have some exposure to Python. For this reason, the time you spend getting python running on your machine is time well spent, even though this can feel like a frustrating investment of time.
 
-If you don't yet have Python, we recommend Python 2.7.15 (https://www.python.org/downloads/release/python-2715/), but we expect the code to work with an existing version of Python that you may happen to have already.
+If you don't yet have Python, we recommend installing either Anaconda (https://www.anaconda.com/download/#macos) or alternatively Python 2.7.15 (https://www.python.org/downloads/release/python-2715/). We expect the code to work with an existing version of Python that you may happen to have already.
 
 # Machine learning
 
