@@ -52,6 +52,13 @@ You will get a long list of warnings; please ignore those warnings. The code tak
 
 The first column is the input data, the second column is the output from a K means clustering, the third column is the output from a spectral clustering algorithm, and the third column is the output from an average linkage clustering algorithm.
 
+If you're adventurous, try changing the number of clusters (on lines 39-40 of `cluster_compare.py` from 2 to 3. After doing so, you should instead get output such as the following.
+```
+python cluster_compare.py
+```
+
+![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/cluster_compare3.png)
+
 
 ## Exercises on machine learning
 
