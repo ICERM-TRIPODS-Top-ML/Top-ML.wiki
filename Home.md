@@ -123,6 +123,8 @@ Can you find an epsilon that identifies the correct number of clusters across al
 
 # Topological feature vectors - Euler curves
 
+Slides can be found [here.](https://www.math.brown.edu/~ysolomon/topvec.pdf)
+
 This section contains python code to use the SECT (Smooth Euler Characteristic Transform) to compare images. For some theoretical results on the SECT, please see the paper _Functional data analysis using a topological summary statistic: The smooth Euler characteristic transform_ at (https://arxiv.org/pdf/1611.06818.pdf) by Crawford, Monod, Chen, Mukherjee, and Rabadan.
 
 ## MNIST Example
