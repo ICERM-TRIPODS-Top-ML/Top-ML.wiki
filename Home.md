@@ -386,6 +386,8 @@ Write a Python script (or code in another language)  that selects 1,000 random p
 
 There are by now a wide variety of ways to incorporate persistent homology information into feature vectors for a machine learning task (Adcock et al 2016, Adams et al 2017, Atienza 2018, Bendich et al 2016, Bubenik 2015, Bubenik & Dlotko 2016, Carriere et al 2015, Carriere & Bauer 2018, Carriere et al 2018, Chazal & Divol 2018, Chen et al 2015, Chevyrev et al 2018, Chung et al 2009, Di Fabio & Ferri 2015, Hofer et al 2017, Kalisnik 2018, Reininghaus et al 2015, Skraba 2018, Topaz et al 2015, Zeppelzauer et al 2016). We tersely describe a few of these approaches.
 
+For Henry's survey slides from the ICERM TRIPODS bootcamp, please see http://www.math.colostate.edu/~adams/talks/PHtoML_Slides.pdf
+
 ## Persistence landscpaes
 
 One example is persistence landscapes (Bubenik 2015). Code is available (as described at Bubenik & Dlotko 2017) at https://www.math.upenn.edu/~dlotko/persistenceLandscape.html, and persistence landscapes are also implementable in R-TDA (https://rdrr.io/cran/TDA/man/landscape.html).
